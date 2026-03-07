@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ═══════════════ PRIMARY SEO ═══════════════ -->
+  <title>CareSync – Clinic Management Software for Indian Doctors | AlphaWave Software</title>
+  <meta name="description" content="CareSync is India's smart clinic management platform. Appointments, patient records, digital prescriptions, GST billing, WhatsApp reminders & patient portal — all in one place. Start free for 30 days." />
+  <meta name="keywords" content="clinic management software India, doctor appointment software, patient management system, digital prescription software, GST billing clinic, WhatsApp appointment reminder, clinic software Surat, healthcare software India, CareSync, AlphaWave Software" />
+  <meta name="author" content="AlphaWave Software, Surat, Gujarat" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://alphawavesoftware.com/caresync" />
+
+  <!-- ═══════════════ OPEN GRAPH ═══════════════ -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="CareSync – Modern Clinic Management Software for Indian Doctors" />
+  <meta property="og:description" content="Replace paper registers & messy WhatsApp groups with one clean platform. Appointments, billing, prescriptions & more. 30-day free trial. No credit card needed." />
+  <meta property="og:url" content="https://alphawavesoftware.com/caresync" />
+  <meta property="og:site_name" content="CareSync by AlphaWave Software" />
+  <meta property="og:locale" content="en_IN" />
+
+  <!-- ═══════════════ TWITTER CARD ═══════════════ -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="CareSync – Clinic Management Software for Indian Doctors" />
+  <meta name="twitter:description" content="Smart appointments, digital prescriptions, GST billing & WhatsApp reminders. One platform for your entire clinic." />
+
+  <!-- ═══════════════ STRUCTURED DATA ═══════════════ -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "CareSync",
+    "applicationCategory": "HealthApplication",
+    "operatingSystem": "Web",
+    "offers": [
+      { "@type": "Offer", "name": "Basic", "price": "999", "priceCurrency": "INR", "billingIncrement": "month" },
+      { "@type": "Offer", "name": "Pro", "price": "1999", "priceCurrency": "INR", "billingIncrement": "month" },
+      { "@type": "Offer", "name": "Enterprise", "price": "3999", "priceCurrency": "INR", "billingIncrement": "month" }
+    ],
+    "publisher": {
+      "@type": "Organization",
+      "name": "AlphaWave Software",
+      "telephone": "+919157877809",
+      "email": "info@alphawavesoftware.com",
+      "address": { "@type": "PostalAddress", "addressLocality": "Surat", "addressRegion": "Gujarat", "addressCountry": "IN" }
+    },
+    "description": "CareSync is a modern clinic management platform for Indian doctors — appointments, patient records, digital prescriptions, GST billing, WhatsApp reminders and patient portal in one web app.",
+    "featureList": ["Smart Appointment Scheduling","Patient Records Management","Digital Prescriptions","GST Billing & Invoices","WhatsApp Appointment Reminders","Revenue Reports & Analytics","Multi-Doctor Support","Patient Self-Service Portal"]
+  }
+  </script>
+
+  <!-- ═══════════════ FONTS ═══════════════ -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,300&display=swap" rel="stylesheet" />
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --teal:    #0d9488;
+      --teal-d:  #0f766e;
+      --teal-l:  #ccfbf1;
+      --navy:    #0f2d3d;
+      --slate:   #1e3a4c;
+      --ash:     #f0fafa;
+      --white:   #ffffff;
+      --text:    #1a2e3b;
+      --muted:   #5a7a8a;
+      --gold:    #f59e0b;
+      --radius:  14px;
+      --shadow:  0 4px 32px rgba(13,148,136,.12);
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: var(--white);
+      color: var(--text);
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+
+    /* ── NAV ── */
+    nav {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(255,255,255,.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid #e2f0ef;
+      padding: 0 5vw;
+      display: flex; align-items: center; justify-content: space-between;
+      height: 68px;
+    }
+    .nav-brand { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+    .nav-logo {
+      width: 40px; height: 40px; border-radius: 10px;
+      background: linear-gradient(135deg, var(--teal), #065f46);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 20px;
+    }
+    .nav-name { font-family: 'DM Serif Display', serif; font-size: 1.35rem; color: var(--navy); }
+    .nav-links { display: flex; gap: 28px; list-style: none; }
+    .nav-links a { text-decoration: none; color: var(--muted); font-size: .9rem; font-weight: 500; transition: color .2s; }
+    .nav-links a:hover { color: var(--teal); }
+    .nav-cta {
+      background: var(--teal); color: #fff; border: none; padding: 10px 22px;
+      border-radius: 8px; font-size: .88rem; font-weight: 600; cursor: pointer;
+      text-decoration: none; transition: background .2s, transform .15s;
+    }
+    .nav-cta:hover { background: var(--teal-d); transform: translateY(-1px); }
+
+    /* ── HERO ── */
+    .hero {
+      position: relative; overflow: hidden;
+      padding: 90px 5vw 80px;
+      background: linear-gradient(160deg, #041d2c 0%, #0f3d4f 55%, #0d9488 100%);
+    }
+    .hero::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%230d9488' fill-opacity='0.07'%3E%3Ccircle cx='30' cy='30' r='2'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+      pointer-events: none;
+    }
+    .hero-inner { max-width: 760px; position: relative; }
+    .hero-badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(13,148,136,.25); border: 1px solid rgba(13,148,136,.5);
+      color: #5eead4; padding: 5px 14px; border-radius: 100px;
+      font-size: .8rem; font-weight: 600; letter-spacing: .05em;
+      margin-bottom: 24px;
+      animation: fadeUp .6s ease both;
+    }
+    .hero h1 {
+      font-family: 'DM Serif Display', serif;
+      font-size: clamp(2.4rem, 5vw, 4rem);
+      color: #fff; line-height: 1.15;
+      margin-bottom: 22px;
+      animation: fadeUp .7s .1s ease both;
+    }
+    .hero h1 em { font-style: italic; color: #5eead4; }
+    .hero-sub {
+      font-size: 1.08rem; color: #a7c8d4; max-width: 580px;
+      margin-bottom: 36px;
+      animation: fadeUp .7s .2s ease both;
+    }
+    .hero-cta-row {
+      display: flex; flex-wrap: wrap; gap: 14px; align-items: center;
+      animation: fadeUp .7s .3s ease both;
+    }
+    .btn-primary {
+      background: var(--teal); color: #fff; text-decoration: none;
+      padding: 15px 32px; border-radius: 10px; font-size: 1rem;
+      font-weight: 700; letter-spacing: .01em;
+      transition: background .2s, transform .15s, box-shadow .2s;
+      box-shadow: 0 6px 24px rgba(13,148,136,.45);
+    }
+    .btn-primary:hover { background: var(--teal-d); transform: translateY(-2px); box-shadow: 0 10px 32px rgba(13,148,136,.55); }
+    .btn-ghost {
+      color: #a7c8d4; text-decoration: none; font-size: .92rem;
+      font-weight: 500; display: flex; align-items: center; gap: 8px;
+      transition: color .2s;
+    }
+    .btn-ghost:hover { color: #fff; }
+    .hero-stats {
+      display: flex; gap: 40px; flex-wrap: wrap;
+      margin-top: 60px; padding-top: 32px;
+      border-top: 1px solid rgba(255,255,255,.1);
+      animation: fadeUp .7s .4s ease both;
+    }
+    .stat-item { display: flex; flex-direction: column; }
+    .stat-num { font-family: 'DM Serif Display', serif; font-size: 2rem; color: #fff; line-height: 1; }
+    .stat-label { font-size: .78rem; color: #80b3c0; letter-spacing: .06em; text-transform: uppercase; margin-top: 4px; }
+
+    /* ── TRUST BAR ── */
+    .trust-bar {
+      background: var(--ash);
+      padding: 18px 5vw;
+      display: flex; flex-wrap: wrap; justify-content: center;
+      gap: 12px 32px; align-items: center;
+      border-bottom: 1px solid #d4eeeb;
+    }
+    .trust-item { display: flex; align-items: center; gap: 7px; font-size: .85rem; color: var(--muted); font-weight: 500; }
+    .trust-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--teal); }
+
+    /* ── SECTION STRUCTURE ── */
+    section { padding: 80px 5vw; }
+    .section-label {
+      font-size: .75rem; font-weight: 700; letter-spacing: .12em;
+      text-transform: uppercase; color: var(--teal); margin-bottom: 10px;
+    }
+    .section-title {
+      font-family: 'DM Serif Display', serif;
+      font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+      color: var(--navy); line-height: 1.2; margin-bottom: 16px;
+    }
+    .section-sub { font-size: 1.05rem; color: var(--muted); max-width: 560px; }
+    .section-head { max-width: 620px; margin-bottom: 52px; }
+
+    /* ── WHAT IS ── */
+    .what-is { background: var(--white); }
+    .what-grid {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center;
+    }
+    .what-copy p { color: var(--muted); font-size: 1.05rem; margin-bottom: 18px; }
+    .what-copy strong { color: var(--text); }
+    .what-visual {
+      background: linear-gradient(135deg, var(--navy), #0f5d6e);
+      border-radius: 20px; padding: 36px;
+      display: flex; flex-direction: column; gap: 16px;
+    }
+    .mock-bar {
+      background: rgba(255,255,255,.1); border-radius: 8px; padding: 14px 18px;
+      display: flex; align-items: center; gap: 12px;
+      border-left: 3px solid var(--teal);
+    }
+    .mock-bar-icon { font-size: 1.3rem; }
+    .mock-bar-text { flex: 1; }
+    .mock-bar-title { color: #fff; font-size: .88rem; font-weight: 600; }
+    .mock-bar-sub { color: #6ab5c4; font-size: .74rem; }
+    .mock-bar-pill {
+      background: rgba(13,148,136,.3); color: #5eead4;
+      font-size: .68rem; font-weight: 700; padding: 3px 9px;
+      border-radius: 100px; white-space: nowrap;
+    }
+
+    /* ── FEATURES ── */
+    .features { background: var(--ash); }
+    .features-grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 24px;
+    }
+    .feat-card {
+      background: var(--white); border-radius: var(--radius);
+      padding: 28px; border: 1px solid #ddefed;
+      transition: transform .25s, box-shadow .25s;
+      position: relative; overflow: hidden;
+    }
+    .feat-card::after {
+      content: ''; position: absolute; inset: 0;
+      background: linear-gradient(135deg, rgba(13,148,136,.04), transparent);
+      opacity: 0; transition: opacity .3s;
+    }
+    .feat-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+    .feat-card:hover::after { opacity: 1; }
+    .feat-icon { font-size: 2rem; margin-bottom: 14px; display: block; }
+    .feat-title { font-size: 1rem; font-weight: 700; color: var(--navy); margin-bottom: 8px; }
+    .feat-desc { font-size: .9rem; color: var(--muted); line-height: 1.6; }
+
+    /* ── HOW IT WORKS ── */
+    .how { background: var(--white); }
+    .steps { display: flex; flex-direction: column; gap: 0; max-width: 720px; }
+    .step {
+      display: grid; grid-template-columns: 56px 1fr; gap: 24px;
+      padding: 28px 0;
+      border-bottom: 1px solid #eaf4f3;
+      animation: fadeUp .5s ease both;
+    }
+    .step:last-child { border-bottom: none; }
+    .step-num {
+      width: 48px; height: 48px; border-radius: 12px;
+      background: linear-gradient(135deg, var(--teal), #065f46);
+      color: #fff; font-size: 1.1rem; font-weight: 700;
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0; margin-top: 4px;
+    }
+    .step-title { font-size: 1rem; font-weight: 700; color: var(--navy); margin-bottom: 6px; }
+    .step-desc { font-size: .92rem; color: var(--muted); }
+
+    /* ── ROLES ── */
+    .roles { background: var(--ash); }
+    .roles-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 20px; }
+    .role-card {
+      background: var(--white); border-radius: var(--radius); padding: 28px;
+      border: 1px solid #ddefed; transition: border-color .2s;
+    }
+    .role-card:hover { border-color: var(--teal); }
+    .role-icon { font-size: 2.2rem; margin-bottom: 12px; }
+    .role-name { font-size: 1rem; font-weight: 700; color: var(--navy); margin-bottom: 10px; }
+    .role-access { font-size: .84rem; color: var(--muted); line-height: 1.7; }
+
+    /* ── PRICING ── */
+    .pricing { background: var(--navy); }
+    .pricing .section-label { color: #5eead4; }
+    .pricing .section-title { color: #fff; }
+    .pricing .section-sub { color: #80b3c0; }
+    .plans { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 24px; }
+    .plan-card {
+      background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.1);
+      border-radius: 18px; padding: 32px;
+      position: relative; transition: transform .25s;
+    }
+    .plan-card:hover { transform: translateY(-4px); }
+    .plan-card.popular {
+      background: rgba(13,148,136,.18);
+      border-color: var(--teal);
+      box-shadow: 0 0 0 1px var(--teal), 0 8px 40px rgba(13,148,136,.3);
+    }
+    .plan-badge {
+      position: absolute; top: -13px; left: 50%; transform: translateX(-50%);
+      background: var(--gold); color: #fff; font-size: .72rem; font-weight: 800;
+      padding: 4px 14px; border-radius: 100px; letter-spacing: .05em;
+      text-transform: uppercase; white-space: nowrap;
+    }
+    .plan-name { font-size: .78rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #5eead4; margin-bottom: 6px; }
+    .plan-price { font-family: 'DM Serif Display', serif; font-size: 2.8rem; color: #fff; line-height: 1; }
+    .plan-price sup { font-size: 1.4rem; vertical-align: top; margin-top: 8px; }
+    .plan-period { font-size: .82rem; color: #80b3c0; margin-top: 4px; margin-bottom: 20px; }
+    .plan-limit { font-size: .88rem; color: #a7c8d4; padding: 12px 0; border-top: 1px solid rgba(255,255,255,.1); border-bottom: 1px solid rgba(255,255,255,.1); margin-bottom: 20px; font-weight: 500; }
+    .plan-features { list-style: none; display: flex; flex-direction: column; gap: 10px; margin-bottom: 28px; }
+    .plan-features li { font-size: .88rem; color: #a7c8d4; display: flex; gap: 9px; align-items: flex-start; }
+    .plan-features li::before { content: '✓'; color: var(--teal); font-weight: 800; flex-shrink: 0; }
+    .plan-btn {
+      display: block; text-align: center; text-decoration: none;
+      padding: 13px; border-radius: 10px; font-size: .92rem; font-weight: 700;
+      transition: all .2s;
+    }
+    .plan-btn-outline { border: 1.5px solid rgba(255,255,255,.3); color: #fff; }
+    .plan-btn-outline:hover { border-color: var(--teal); color: #5eead4; }
+    .plan-btn-fill { background: var(--teal); color: #fff; }
+    .plan-btn-fill:hover { background: var(--teal-d); }
+    .pricing-note { text-align: center; color: #6699aa; font-size: .85rem; margin-top: 28px; }
+
+    /* ── INCLUDED ── */
+    .included { background: var(--ash); }
+    .included-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+    .inc-box { background: var(--white); border-radius: var(--radius); padding: 32px; border: 1px solid #ddefed; }
+    .inc-box h3 { font-size: 1rem; font-weight: 700; color: var(--navy); margin-bottom: 18px; display: flex; gap: 8px; align-items: center; }
+    .inc-list { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+    .inc-list li { font-size: .9rem; color: var(--muted); display: flex; gap: 9px; align-items: flex-start; }
+
+    /* ── FAQ ── */
+    .faq { background: var(--white); }
+    .faq-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; max-width: 900px; }
+    .faq-item { background: var(--ash); border-radius: var(--radius); padding: 24px; border: 1px solid #ddefed; }
+    .faq-q { font-size: .95rem; font-weight: 700; color: var(--navy); margin-bottom: 8px; }
+    .faq-a { font-size: .88rem; color: var(--muted); line-height: 1.7; }
+
+    /* ── CTA ── */
+    .cta-section {
+      background: linear-gradient(135deg, var(--teal) 0%, #065f46 100%);
+      padding: 80px 5vw; text-align: center;
+    }
+    .cta-section h2 { font-family: 'DM Serif Display', serif; font-size: clamp(2rem, 4vw, 3rem); color: #fff; margin-bottom: 14px; }
+    .cta-section p { font-size: 1.05rem; color: rgba(255,255,255,.75); margin-bottom: 36px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; align-items: center; }
+    .btn-white {
+      background: #fff; color: var(--teal); text-decoration: none;
+      padding: 15px 34px; border-radius: 10px; font-size: 1rem; font-weight: 700;
+      transition: transform .15s, box-shadow .2s;
+      box-shadow: 0 4px 20px rgba(0,0,0,.15);
+    }
+    .btn-white:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(0,0,0,.2); }
+    .cta-contact { display: flex; flex-wrap: wrap; gap: 24px; justify-content: center; margin-top: 36px; }
+    .cta-contact a { color: rgba(255,255,255,.85); text-decoration: none; font-size: .92rem; font-weight: 500; display: flex; gap: 7px; align-items: center; transition: color .2s; }
+    .cta-contact a:hover { color: #fff; }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--navy);
+      padding: 36px 5vw;
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+      gap: 16px;
+    }
+    .footer-brand { font-family: 'DM Serif Display', serif; font-size: 1.1rem; color: #fff; }
+    .footer-brand span { color: #5eead4; }
+    .footer-copy { font-size: .8rem; color: #5a7a8a; }
+    .footer-links { display: flex; gap: 20px; }
+    .footer-links a { font-size: .8rem; color: #5a7a8a; text-decoration: none; transition: color .2s; }
+    .footer-links a:hover { color: var(--teal); }
+
+    /* ── ANIMATIONS ── */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(22px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 768px) {
+      .nav-links { display: none; }
+      .what-grid { grid-template-columns: 1fr; }
+      .faq-grid { grid-template-columns: 1fr; }
+      .included-grid { grid-template-columns: 1fr; }
+      .hero-stats { gap: 24px; }
+      section { padding: 60px 5vw; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ════════════════════════════════════════
+       NAV
+  ════════════════════════════════════════ -->
+  <nav aria-label="Main navigation">
+    <a class="nav-brand" href="#">
+      <div class="nav-logo" aria-hidden="true">🩺</div>
+      <span class="nav-name">CareSync</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#features">Features</a></li>
+      <li><a href="#how">How It Works</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <a class="nav-cta" href="#pricing">Start Free Trial</a>
+  </nav>
+
+  <!-- ════════════════════════════════════════
+       HERO
+  ════════════════════════════════════════ -->
+  <header class="hero" role="banner">
+    <div class="hero-inner">
+      <div class="hero-badge">
+        <span>🇮🇳</span> Made for Indian Clinics · by AlphaWave Software
+      </div>
+      <h1>
+        Run Your Clinic <em>Smarter,</em><br />Not Harder
+      </h1>
+      <p class="hero-sub">
+        CareSync replaces paper registers, messy WhatsApp groups and disconnected billing software with
+        one clean, fast platform — accessible from any phone, tablet or computer.
+      </p>
+      <div class="hero-cta-row">
+        <a class="btn-primary" href="#pricing">Start 30-Day Free Trial →</a>
+        <a class="btn-ghost" href="#features">↓ &nbsp;See all features</a>
+      </div>
+      <div class="hero-stats" aria-label="Key statistics">
+        <div class="stat-item">
+          <span class="stat-num">1,200+</span>
+          <span class="stat-label">Patients Managed</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num">3+</span>
+          <span class="stat-label">Active Clinics</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num">99.9%</span>
+          <span class="stat-label">Uptime Guaranteed</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num">30</span>
+          <span class="stat-label">Days Free Trial</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- TRUST BAR -->
+  <div class="trust-bar" role="complementary" aria-label="Trust signals">
+    <span class="trust-item"><span class="trust-dot"></span>No credit card required</span>
+    <span class="trust-item"><span class="trust-dot"></span>100% web-based — no install</span>
+    <span class="trust-item"><span class="trust-dot"></span>SSL encrypted &amp; daily backups</span>
+    <span class="trust-item"><span class="trust-dot"></span>GST billing included</span>
+    <span class="trust-item"><span class="trust-dot"></span>WhatsApp reminders</span>
+    <span class="trust-item"><span class="trust-dot"></span>Cancel anytime</span>
+  </div>
+
+  <!-- ════════════════════════════════════════
+       WHAT IS CARESYNC
+  ════════════════════════════════════════ -->
+  <section class="what-is" id="about" aria-labelledby="what-title">
+    <div class="what-grid">
+      <div class="what-copy">
+        <p class="section-label">What is CareSync?</p>
+        <h2 id="what-title" class="section-title">One Platform for Your Entire Practice</h2>
+        <p>
+          Whether you are a <strong>solo GP</strong>, a <strong>multi-doctor specialty clinic</strong>, or a
+          hospital-affiliated centre — CareSync scales with your practice. From booking the first appointment
+          to downloading a GST invoice, every step happens in one place.
+        </p>
+        <p>
+          Your receptionist handles appointments from the front desk. Your doctors write digital prescriptions
+          from any room. Your patients book and track visits on their own portal. <strong>Your accountant
+          exports revenue data in seconds.</strong>
+        </p>
+        <p>
+          Built by <strong>AlphaWave Software, Surat</strong> — designed specifically for how Indian clinics work.
+        </p>
+      </div>
+      <div class="what-visual" aria-hidden="true">
+        <div class="mock-bar">
+          <span class="mock-bar-icon">📅</span>
+          <div class="mock-bar-text">
+            <div class="mock-bar-title">Today's Appointments</div>
+            <div class="mock-bar-sub">Dr. Sharma · 14 patients</div>
+          </div>
+          <span class="mock-bar-pill">Live</span>
+        </div>
+        <div class="mock-bar">
+          <span class="mock-bar-icon">💊</span>
+          <div class="mock-bar-text">
+            <div class="mock-bar-title">Prescription Sent</div>
+            <div class="mock-bar-sub">Rahul M. · PDF generated</div>
+          </div>
+          <span class="mock-bar-pill">Done</span>
+        </div>
+        <div class="mock-bar">
+          <span class="mock-bar-icon">📲</span>
+          <div class="mock-bar-text">
+            <div class="mock-bar-title">WhatsApp Reminder Sent</div>
+            <div class="mock-bar-sub">8 reminders for tomorrow</div>
+          </div>
+          <span class="mock-bar-pill">Auto</span>
+        </div>
+        <div class="mock-bar">
+          <span class="mock-bar-icon">🧾</span>
+          <div class="mock-bar-text">
+            <div class="mock-bar-title">GST Invoice #1042</div>
+            <div class="mock-bar-sub">₹850 · Paid via UPI</div>
+          </div>
+          <span class="mock-bar-pill">Paid</span>
+        </div>
+        <div class="mock-bar">
+          <span class="mock-bar-icon">📊</span>
+          <div class="mock-bar-text">
+            <div class="mock-bar-title">Revenue This Month</div>
+            <div class="mock-bar-sub">↑ 18% vs last month</div>
+          </div>
+          <span class="mock-bar-pill">+18%</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       FEATURES
+  ════════════════════════════════════════ -->
+  <section class="features" id="features" aria-labelledby="feat-title">
+    <div class="section-head">
+      <p class="section-label">Core Features</p>
+      <h2 id="feat-title" class="section-title">Everything Your Clinic Needs. Nothing You Don't.</h2>
+      <p class="section-sub">Eight powerful modules, one seamless platform. No extra software. No complicated setup.</p>
+    </div>
+    <div class="features-grid">
+      <article class="feat-card">
+        <span class="feat-icon" aria-hidden="true">📅</span>
+        <h3 class="feat-title">Smart Appointment Scheduling</h3>
+        <p class="feat-desc">Book, confirm &amp; track appointments with a live day-wise calendar. Each doctor gets their own slot schedule. <strong>No double-bookings — ever.</strong></p>
+      </article>
+      <article class="feat-card">
+        <span class="feat-icon" aria-hidden="true">👥</span>
+        <h3 class="feat-title">Complete Patient Records</h3>
+        <p class="feat-desc">Full patient profiles — name, phone, age, blood group, allergies, visit history and medical notes. Searchable in seconds from any device.</p>
+      </article>
+      <article class="feat-card">
+        <span class="feat-icon" aria-hidden="true">💊</span>
+        <h3 class="feat-title">Digital Prescriptions</h3>
+        <p class="feat-desc">Write Rx digitally, choose medicines from your formulary, set dosage &amp; frequency, and generate a branded PDF prescription instantly.</p>
+      </article>
+      <article class="feat-card">
+        <span class="feat-icon" aria-hidden="true">🧾</span>
+        <h3 class="feat-title">GST Billing &amp; Invoices</h3>
+        <p class="feat-desc">Itemised invoices in under 30 seconds. GST support built-in. Track paid, unpaid and draft bills. Accept cash, UPI, card or insurance.</p>
+      </article>
+      <article class="feat-card">
+        <span class="feat-icon" aria-hidden="true">📲</span>
+        <h3 class="feat-title">WhatsApp Appointment Reminders</h3>
+        <p class="feat-desc">Automatic reminders sent 24 hours before every appointment. Proven to reduce no-shows and last-minute cancellations — hands-free.</p>
+      </article>
+      <article class="feat-card">
+        <span class="feat-icon" aria-hidden="true">📊</span>
+        <h3 class="feat-title">Revenue Reports &amp; Analytics</h3>
+        <p class="feat-desc">Live revenue charts, appointment trends and patient growth — all on your dashboard. Export data for your accountant anytime.</p>
+      </article>
+      <article class="feat-card">
+        <span class="feat-icon" aria-hidden="true">👤</span>
+        <h3 class="feat-title">Multi-Doctor &amp; Role-Based Access</h3>
+        <p class="feat-desc">Add unlimited doctors, receptionists and admin staff. Each gets their own login with access only to the modules they need.</p>
+      </article>
+      <article class="feat-card">
+        <span class="feat-icon" aria-hidden="true">🌐</span>
+        <h3 class="feat-title">Patient Self-Service Portal</h3>
+        <p class="feat-desc">Patients get their own login to book appointments, view past prescriptions and download invoices — like Practo, but exclusively your clinic's.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       HOW IT WORKS
+  ════════════════════════════════════════ -->
+  <section class="how" id="how" aria-labelledby="how-title">
+    <div class="section-head">
+      <p class="section-label">Setup Guide</p>
+      <h2 id="how-title" class="section-title">Go Live in Under 10 Minutes</h2>
+      <p class="section-sub">No IT team needed. No software to install. Follow these seven simple steps and your clinic is live.</p>
+    </div>
+    <ol class="steps" style="list-style:none;">
+      <li class="step">
+        <div class="step-num">1</div>
+        <div>
+          <h3 class="step-title">Register Your Clinic</h3>
+          <p class="step-desc">Fill in your clinic name, address and city, then choose a subscription plan. Takes less than 2 minutes.</p>
+        </div>
+      </li>
+      <li class="step">
+        <div class="step-num">2</div>
+        <div>
+          <h3 class="step-title">Create the Admin Account</h3>
+          <p class="step-desc">Enter the name, email and password for the clinic admin — typically you (the doctor) or your practice manager.</p>
+        </div>
+      </li>
+      <li class="step">
+        <div class="step-num">3</div>
+        <div>
+          <h3 class="step-title">Add Your Doctors &amp; Staff</h3>
+          <p class="step-desc">From the Users page, add each doctor with their specialization and receptionists. They'll receive an email invite to set their own password.</p>
+        </div>
+      </li>
+      <li class="step">
+        <div class="step-num">4</div>
+        <div>
+          <h3 class="step-title">Add Your Medicines</h3>
+          <p class="step-desc">Build your clinic formulary once. When writing prescriptions, type a medicine name and it auto-completes — no more spelling errors on Rx.</p>
+        </div>
+      </li>
+      <li class="step">
+        <div class="step-num">5</div>
+        <div>
+          <h3 class="step-title">Register Your Patients</h3>
+          <p class="step-desc">Add patients from the Patients page or let them self-register from the Patient Portal. Their profile is instantly visible to all doctors at your clinic.</p>
+        </div>
+      </li>
+      <li class="step">
+        <div class="step-num">6</div>
+        <div>
+          <h3 class="step-title">Start Booking Appointments</h3>
+          <p class="step-desc">Open the Appointments page and book your first slot. Choose the patient, doctor, date and time. The system prevents double-bookings automatically.</p>
+        </div>
+      </li>
+      <li class="step">
+        <div class="step-num">7</div>
+        <div>
+          <h3 class="step-title">You're Live! 🎉</h3>
+          <p class="step-desc">Share your clinic's Patient Portal link with patients. They can log in, book appointments, view their Rx history and download invoices — anytime, from any device.</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       ROLES
+  ════════════════════════════════════════ -->
+  <section class="roles" aria-labelledby="roles-title">
+    <div class="section-head">
+      <p class="section-label">Role-Based Access</p>
+      <h2 id="roles-title" class="section-title">The Right Access for Every Person</h2>
+      <p class="section-sub">Each team member sees only what they need. Secure, simple, and no training headaches.</p>
+    </div>
+    <div class="roles-grid">
+      <div class="role-card">
+        <div class="role-icon">👨‍⚕️</div>
+        <h3 class="role-name">Doctor</h3>
+        <p class="role-access">Dashboard · Appointments · Patients · Prescriptions · Billing · Medicines · Reports</p>
+      </div>
+      <div class="role-card">
+        <div class="role-icon">🙋</div>
+        <h3 class="role-name">Receptionist</h3>
+        <p class="role-access">Dashboard · Appointments · Patients · Billing</p>
+      </div>
+      <div class="role-card">
+        <div class="role-icon">⚙️</div>
+        <h3 class="role-name">Admin</h3>
+        <p class="role-access">Full access — all modules + Users · Clinics · Settings</p>
+      </div>
+      <div class="role-card">
+        <div class="role-icon">👤</div>
+        <h3 class="role-name">Patient</h3>
+        <p class="role-access">Patient Portal: book appointments · view prescriptions · download invoices</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       PRICING
+  ════════════════════════════════════════ -->
+  <section class="pricing" id="pricing" aria-labelledby="price-title">
+    <div class="section-head">
+      <p class="section-label">Plans &amp; Pricing</p>
+      <h2 id="price-title" class="section-title">Simple, Transparent Pricing</h2>
+      <p class="section-sub">All plans include a 30-day free trial with full access. No credit card required to start.</p>
+    </div>
+    <div class="plans">
+      <!-- Basic -->
+      <div class="plan-card">
+        <p class="plan-name">Basic</p>
+        <div class="plan-price"><sup>₹</sup>999</div>
+        <p class="plan-period">per month</p>
+        <p class="plan-limit">1 Doctor · Up to 300 patients/month</p>
+        <ul class="plan-features">
+          <li>Unlimited appointments</li>
+          <li>Complete patient records</li>
+          <li>Digital prescriptions</li>
+          <li>Billing &amp; GST invoices</li>
+          <li>Revenue reports</li>
+          <li>Patient portal</li>
+          <li>SSL encryption &amp; daily backups</li>
+        </ul>
+        <a class="plan-btn plan-btn-outline" href="tel:9157877809">Get Started</a>
+      </div>
+      <!-- Pro -->
+      <div class="plan-card popular">
+        <div class="plan-badge">⭐ Most Popular</div>
+        <p class="plan-name">Pro</p>
+        <div class="plan-price"><sup>₹</sup>1,999</div>
+        <p class="plan-period">per month</p>
+        <p class="plan-limit">Up to 5 Doctors · Up to 1,000 patients/month</p>
+        <ul class="plan-features">
+          <li>Everything in Basic</li>
+          <li>WhatsApp appointment reminders</li>
+          <li>Multi-doctor scheduling</li>
+          <li>Advanced revenue analytics</li>
+          <li>Priority email support</li>
+        </ul>
+        <a class="plan-btn plan-btn-fill" href="tel:9157877809">Start Free Trial</a>
+      </div>
+      <!-- Enterprise -->
+      <div class="plan-card">
+        <p class="plan-name">Enterprise</p>
+        <div class="plan-price"><sup>₹</sup>3,999</div>
+        <p class="plan-period">per month</p>
+        <p class="plan-limit">Unlimited Doctors · Multi-branch support</p>
+        <ul class="plan-features">
+          <li>Everything in Pro</li>
+          <li>Multi-branch management</li>
+          <li>Dedicated account manager</li>
+          <li>Custom onboarding &amp; training</li>
+          <li>Priority support SLA</li>
+        </ul>
+        <a class="plan-btn plan-btn-outline" href="mailto:info@alphawavesoftware.com">Contact Us</a>
+      </div>
+    </div>
+    <p class="pricing-note">All plans include a 30-day free trial · No credit card needed · Cancel anytime</p>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       WHAT'S INCLUDED
+  ════════════════════════════════════════ -->
+  <section class="included" aria-labelledby="inc-title">
+    <div class="section-head">
+      <p class="section-label">What's Included</p>
+      <h2 id="inc-title" class="section-title">Every Plan is Loaded</h2>
+    </div>
+    <div class="included-grid">
+      <div class="inc-box">
+        <h3>✅ All Plans Include</h3>
+        <ul class="inc-list">
+          <li><span>✅</span> Unlimited appointments</li>
+          <li><span>✅</span> Complete patient records</li>
+          <li><span>✅</span> Digital prescriptions with PDF</li>
+          <li><span>✅</span> Billing &amp; GST invoices</li>
+          <li><span>✅</span> Revenue reports &amp; dashboard</li>
+          <li><span>✅</span> Patient self-service portal</li>
+          <li><span>✅</span> SSL encryption</li>
+          <li><span>✅</span> Daily data backups</li>
+          <li><span>✅</span> 30-day free trial</li>
+        </ul>
+      </div>
+      <div class="inc-box">
+        <h3>⭐ Pro &amp; Enterprise Also Get</h3>
+        <ul class="inc-list">
+          <li><span>⭐</span> WhatsApp appointment reminders</li>
+          <li><span>⭐</span> Multi-doctor scheduling</li>
+          <li><span>⭐</span> Advanced revenue analytics</li>
+          <li><span>⭐</span> Priority email support</li>
+          <li><span>🏢</span> Multi-branch support <em>(Enterprise)</em></li>
+          <li><span>🏢</span> Dedicated account manager <em>(Enterprise)</em></li>
+          <li><span>🏢</span> Custom onboarding <em>(Enterprise)</em></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       FAQ
+  ════════════════════════════════════════ -->
+  <section class="faq" id="faq" aria-labelledby="faq-title">
+    <div class="section-head">
+      <p class="section-label">FAQ</p>
+      <h2 id="faq-title" class="section-title">Frequently Asked Questions</h2>
+    </div>
+    <div class="faq-grid">
+      <div class="faq-item">
+        <p class="faq-q">Is there really a free trial?</p>
+        <p class="faq-a">Yes. Every new clinic gets 30 days of full access — no credit card, no commitment. Explore every feature before you decide.</p>
+      </div>
+      <div class="faq-item">
+        <p class="faq-q">Can I change my plan later?</p>
+        <p class="faq-a">Absolutely. Upgrade or downgrade anytime from your Settings page. Your data is always preserved.</p>
+      </div>
+      <div class="faq-item">
+        <p class="faq-q">Is my patient data safe?</p>
+        <p class="faq-a">Yes. All data is encrypted in transit (SSL) and at rest. We follow strict data privacy standards. Your data belongs to you — always.</p>
+      </div>
+      <div class="faq-item">
+        <p class="faq-q">Can patients book from their mobile?</p>
+        <p class="faq-a">Yes. The Patient Portal is fully mobile-friendly. Works on any smartphone browser — no app to download.</p>
+      </div>
+      <div class="faq-item">
+        <p class="faq-q">Do I need to install any software?</p>
+        <p class="faq-a">No. CareSync is 100% web-based. Open a browser on any device — phone, tablet or computer — and you're ready to go.</p>
+      </div>
+      <div class="faq-item">
+        <p class="faq-q">What if I need help getting started?</p>
+        <p class="faq-a">Our team at AlphaWave Software will help you onboard. Call or WhatsApp us at <strong>9157877809</strong> — we're happy to walk you through setup.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       FINAL CTA
+  ════════════════════════════════════════ -->
+  <section class="cta-section" aria-labelledby="cta-title">
+    <h2 id="cta-title">Ready to Modernise Your Clinic?</h2>
+    <p>Start your 30-day free trial today — no credit card needed. Go live in under 10 minutes.</p>
+    <div class="cta-row">
+      <a class="btn-white" href="tel:9157877809">📞 Call 9157877809</a>
+      <a class="btn-white" href="mailto:info@alphawavesoftware.com">✉️ Email Us</a>
+    </div>
+    <div class="cta-contact">
+      <a href="tel:9157877809">📞 9157877809</a>
+      <a href="mailto:info@alphawavesoftware.com">✉️ info@alphawavesoftware.com</a>
+      <span style="color:rgba(255,255,255,.6); font-size:.9rem;">📍 AlphaWave Software · Surat, Gujarat</span>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       FOOTER
+  ════════════════════════════════════════ -->
+  <footer role="contentinfo">
+    <div class="footer-brand">CareSync <span>by AlphaWave Software</span></div>
+    <p class="footer-copy">© 2025 AlphaWave Software, Surat, Gujarat. All rights reserved.</p>
+    <div class="footer-links">
+      <a href="tel:9157877809">Call</a>
+      <a href="mailto:info@alphawavesoftware.com">Email</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+    </div>
+  </footer>
+
+</body>
+</html>
