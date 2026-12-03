@@ -6,7 +6,7 @@
 
   <!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• PRIMARY SEO â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
   <title>CareSync - Clinic Management Software for Indian Doctors | AlphaWave Software</title>
-  <meta name="description" content="CareSync is India's smart clinic management platform. Appointments, patient records, digital prescriptions, GST billing, WhatsApp reminders & patient portal â€” all in one place. Start free for 30 days." />
+  <meta name="description" content="CareSync brings appointments, patient records, digital prescriptions and billing together in one clinic workspace. Compare plans and set up your clinic online." />
   <meta name="keywords" content="clinic management software India, doctor appointment software, patient management system, digital prescription software, GST billing clinic, WhatsApp appointment reminder, clinic software Surat, healthcare software India, CareSync, AlphaWave Software" />
   <meta name="author" content="AlphaWave Software, Surat, Gujarat" />
   <meta name="robots" content="index, follow" />
@@ -15,7 +15,7 @@
   <!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• OPEN GRAPH â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
   <meta property="og:type" content="website" />
   <meta property="og:title" content="CareSync - Modern Clinic Management Software for Indian Doctors" />
-  <meta property="og:description" content="Replace paper registers & messy WhatsApp groups with one clean platform. Appointments, billing, prescriptions & more. 30-day free trial. No credit card needed." />
+  <meta property="og:description" content="Bring appointments, patient records, digital prescriptions and billing together in one clinic workspace." />
   <meta property="og:url" content="https://alphawavesoftware.com/caresync" />
   <meta property="og:site_name" content="CareSync by AlphaWave Software" />
   <meta property="og:locale" content="en_IN" />
@@ -92,6 +92,19 @@
       padding: 0 5vw;
       display: flex; align-items: center; justify-content: space-between;
       height: 68px;
+    }
+    .nav-actions { display: flex; align-items: center; gap: 10px; }
+    .nav-toggle {
+      display: none;
+      width: 42px; height: 42px;
+      border: 1px solid #d8ece9;
+      border-radius: 10px;
+      background: #fff;
+      color: var(--navy);
+      cursor: pointer;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
     }
     .nav-brand { display: flex; align-items: center; gap: 10px; text-decoration: none; }
     .nav-logo {
@@ -486,14 +499,322 @@
       to   { opacity: 1; transform: translateY(0); }
     }
 
+    @keyframes floatPanel {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-8px); }
+    }
+
+    .hero-panel { animation: fadeUp .7s .2s ease both, floatPanel 6s 1s ease-in-out infinite; }
+    .hero-kpi { transition: transform .25s ease, background .25s ease, border-color .25s ease; }
+    .hero-kpi:hover { transform: translateY(-3px); background: rgba(255,255,255,.09); border-color: rgba(94,234,212,.28); }
+    .nav { transition: box-shadow .25s ease, background .25s ease; }
+    .nav.scrolled { box-shadow: 0 10px 30px rgba(15,45,61,.08); background: rgba(255,255,255,.97); }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity .7s cubic-bezier(.16,1,.3,1), transform .7s cubic-bezier(.16,1,.3,1);
+    }
+    .reveal.visible { opacity: 1; transform: none; }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+      .reveal { opacity: 1; transform: none; }
+    }
+
     /* â”€â”€ RESPONSIVE â”€â”€ */
     @media (max-width: 768px) {
-      .nav-links { display: none; }
+      nav { height: 64px; }
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 64px; left: 16px; right: 16px;
+        flex-direction: column;
+        gap: 0;
+        background: #fff;
+        border: 1px solid #dcefeb;
+        border-radius: 14px;
+        padding: 8px;
+        box-shadow: 0 18px 45px rgba(15,45,61,.16);
+      }
+      .nav-links.open { display: flex; }
+      .nav-links a { display: block; padding: 12px 14px; }
+      .nav-toggle { display: flex; }
+      .nav-cta { display: none; }
       .what-grid { grid-template-columns: 1fr; }
       .included-grid { grid-template-columns: 1fr; }
       .hero-stats { gap: 24px; }
       .hero-content { grid-template-columns: 1fr; gap: 28px; }
       section { padding: 60px 5vw; }
+    }
+
+    /* Sales-focused visual system */
+    :root {
+      --teal: #087f72;
+      --teal-d: #06675e;
+      --teal-l: #e4f6f1;
+      --navy: #14332f;
+      --ash: #f4f8f6;
+      --text: #1d3531;
+      --muted: #647a74;
+      --shadow: 0 18px 54px rgba(20, 67, 57, .13);
+    }
+
+    body { letter-spacing: -.01em; }
+    nav { padding-inline: max(5vw, calc((100vw - 1320px) / 2)); height: 74px; }
+    .nav-logo { box-shadow: 0 7px 18px rgba(8,127,114,.2); }
+    .nav-name { font-family: 'DM Sans',sans-serif; font-weight: 800; letter-spacing: -.06em; }
+    .nav-links { gap: clamp(16px,2.2vw,32px); }
+    .nav-links a { font-weight: 600; color: #536b65; position: relative; }
+    .nav-links a::after { content:''; position:absolute; left:0; right:100%; bottom:-7px; height:2px; border-radius:2px; background:var(--teal); transition:right .2s ease; }
+    .nav-links a:hover::after { right:0; }
+    .nav-login { text-decoration:none; color:var(--navy); font-size:.9rem; font-weight:700; padding:10px 12px; transition:color .2s; }
+    .nav-login:hover { color:var(--teal); }
+    .nav-cta { display:inline-flex; align-items:center; gap:10px; padding:12px 18px; border-radius:11px; box-shadow:0 7px 18px rgba(8,127,114,.2); }
+    .nav-cta span, .btn-primary span { transition:transform .2s ease; }
+    .nav-cta:hover span, .btn-primary:hover span { transform:translateX(3px); }
+
+    .hero {
+      min-height: 640px;
+      padding: clamp(68px,8vw,108px) max(5vw,calc((100vw - 1320px)/2)) 82px;
+      background:
+        radial-gradient(ellipse at 86% 20%, rgba(166,225,207,.34), transparent 34%),
+        radial-gradient(ellipse at 8% 100%, rgba(205,239,222,.42), transparent 38%),
+        linear-gradient(135deg,#f6fbf8 0%,#edf7f3 55%,#f7faf6 100%);
+    }
+    .hero::before { opacity:.28; background-size:32px 32px; }
+    .hero::after { content:''; position:absolute; width:440px; height:440px; right:-170px; top:-220px; border:1px solid rgba(8,127,114,.12); border-radius:50%; box-shadow:0 0 0 42px rgba(8,127,114,.025),0 0 0 84px rgba(8,127,114,.02); pointer-events:none; }
+    .hero-content { max-width:1320px; grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr); gap:clamp(34px,6vw,88px); }
+    .hero-inner { max-width:620px; }
+    .hero-badge { background:#e4f5ef; border:1px solid #cce9dd; color:#17695d; padding:8px 13px; font-size:.76rem; letter-spacing:.015em; margin-bottom:23px; }
+    .hero-badge-dot { width:8px; height:8px; border-radius:50%; background:#18a879; box-shadow:0 0 0 4px rgba(24,168,121,.12); }
+    .hero h1 { color:#153b34; font-family:'DM Sans',sans-serif; font-size:clamp(3.35rem,6.1vw,5.5rem); font-weight:700; letter-spacing:-.075em; line-height:.99; margin-bottom:22px; }
+    .hero h1 em { font-style:normal; color:#078677; }
+    .hero-sub { color:#617a72; font-size:clamp(1rem,1.25vw,1.12rem); line-height:1.75; max-width:520px; margin-bottom:28px; }
+    .hero-cta-row { gap:18px; }
+    .btn-primary { display:inline-flex; align-items:center; gap:12px; padding:15px 20px; border-radius:12px; background:#087f72; box-shadow:0 12px 26px rgba(8,127,114,.23); }
+    .btn-primary:hover { background:#06675e; box-shadow:0 15px 34px rgba(8,127,114,.28); }
+    .btn-ghost { color:#30594f; font-weight:700; }
+    .btn-ghost:hover { color:#087f72; }
+    .play-icon { display:inline-flex; width:30px; height:30px; align-items:center; justify-content:center; border-radius:50%; background:#dcefe8; color:#087f72; }
+    .hero-assurance { display:flex; flex-wrap:wrap; gap:10px 18px; margin-top:27px; color:#617a72; font-size:.78rem; font-weight:600; }
+    .hero-assurance span { display:inline-flex; align-items:center; gap:6px; }
+    .hero-assurance b { color:#087f72; font-size:.88rem; }
+
+    .hero-panel {
+      width:100%; max-width:690px; justify-self:end; padding:0;
+      background:#fff; border:1px solid rgba(33,81,69,.13); border-radius:18px;
+      box-shadow:0 34px 90px rgba(24,70,58,.17),0 5px 16px rgba(24,70,58,.07);
+      overflow:hidden; backdrop-filter:none;
+      animation:fadeUp .75s .2s ease both,floatPanel 7s 1.1s ease-in-out infinite;
+      transform-origin:center;
+    }
+    .app-preview {
+      display:grid; grid-template-columns:clamp(112px,20%,142px) minmax(0,1fr);
+      min-height:382px; background:#f7f6f2; color:#17252e;
+      font-family:'DM Sans',sans-serif;
+    }
+    .preview-sidebar {
+      display:flex; flex-direction:column; gap:12px; min-width:0;
+      padding:14px 9px 10px; background:#102529; color:#a8b6bc;
+    }
+    .preview-brand { display:flex; align-items:center; gap:6px; padding:0 4px 8px; color:#f7fbfa; font-size:.79rem; font-weight:800; }
+    .preview-mark { display:grid; place-items:center; flex:none; width:23px; height:23px; border-radius:7px; background:#087f72; color:#fff; font-size:.88rem; }
+    .preview-brand-name { min-width:0; line-height:1.1; }
+    .preview-brand-name span { color:#22b69b; }
+    .preview-brand-name small { display:block; margin-top:3px; color:#75888b; font-size:.36rem; letter-spacing:.12em; }
+    .preview-clinic { padding:7px 8px; border:1px solid rgba(255,255,255,.09); border-radius:9px; background:rgba(255,255,255,.06); }
+    .preview-clinic strong,.preview-clinic small { display:block; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+    .preview-clinic strong { color:#f3f7f6; font-size:.53rem; }
+    .preview-clinic small { margin-top:3px; color:#84989b; font-size:.46rem; }
+    .preview-nav { display:grid; gap:3px; }
+    .preview-nav-label { padding:7px 7px 3px; color:#60777b; font-size:.42rem; font-weight:800; letter-spacing:.12em; }
+    .preview-nav-item { display:flex; align-items:center; gap:6px; min-width:0; padding:6px 7px; border-radius:6px; color:#a8b6bc; font-size:.51rem; font-weight:500; white-space:nowrap; }
+    .preview-nav-item i { width:13px; flex:none; font-size:.62rem; font-style:normal; text-align:center; }
+    .preview-nav-item.selected { background:rgba(8,127,114,.25); color:#72dbc1; }
+    .preview-main { min-width:0; overflow:hidden; }
+    .preview-topbar { height:48px; display:flex; align-items:center; justify-content:space-between; gap:8px; padding:0 13px; border-bottom:1px solid #e8e9e5; background:#fff; }
+    .preview-topbar strong { display:block; overflow:hidden; color:#263642; font-size:.62rem; font-weight:750; text-overflow:ellipsis; white-space:nowrap; }
+    .preview-topbar small { display:block; margin-top:2px; color:#81909b; font-size:.45rem; }
+    .preview-mode { flex:none; padding:5px 8px; border:1px solid #e9e8e2; border-radius:20px; color:#53636b; font-size:.48rem; font-weight:700; }
+    .preview-content { padding:12px 13px 15px; min-width:0; font-size:9px; }
+    .preview-heading { display:flex; align-items:center; justify-content:space-between; gap:7px; margin-bottom:10px; }
+    .preview-eyebrow { color:#0b8878; font-size:.53rem; font-weight:800; letter-spacing:.06em; white-space:nowrap; }
+    .preview-tabs { display:flex; gap:4px; color:#64737c; font-size:.45rem; white-space:nowrap; }
+    .preview-tabs span { padding:4px 6px; border:1px solid #e4e6e2; border-radius:20px; background:#fff; }
+    .preview-tabs .selected { border-color:#0b9b88; background:#0b9b88; color:#fff; }
+    .preview-metrics { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:7px; }
+    .preview-metric { display:flex; flex-direction:column; align-items:flex-start; min-width:0; padding:9px 8px 8px; border:1px solid #e9e8e2; border-radius:11px; background:#fff; box-shadow:0 1px 3px rgba(23,37,46,.06); }
+    .preview-metric-icon { display:grid; place-items:center; width:24px; height:24px; margin-bottom:6px; border-radius:8px; background:#e9f4f1; font-size:.7rem; }
+    .preview-metric strong { color:#16252e; font-size:1.1rem; font-weight:800; letter-spacing:-.06em; line-height:1.1; }
+    .preview-metric span { overflow:hidden; max-width:100%; margin-top:3px; color:#53636e; font-size:.48rem; font-weight:600; text-overflow:ellipsis; white-space:nowrap; }
+    .preview-metric small { overflow:hidden; max-width:100%; margin-top:4px; color:#0e9a69; font-size:.43rem; font-weight:700; text-overflow:ellipsis; white-space:nowrap; }
+    .preview-metric:nth-child(2) .preview-metric-icon { background:#edf2fa; }
+    .preview-metric:nth-child(3) .preview-metric-icon { background:#f3effb; }
+    .preview-metric:nth-child(4) .preview-metric-icon { background:#fff5e6; }
+    .preview-lower { display:grid; grid-template-columns:minmax(0,1.32fr) minmax(0,.92fr); gap:8px; margin-top:10px; }
+    .preview-appointments,.preview-actions,.preview-queue { min-width:0; padding:9px; border:1px solid #e9e8e2; border-radius:11px; background:#fff; box-shadow:0 1px 3px rgba(23,37,46,.05); }
+    .preview-section-title { display:flex; justify-content:space-between; align-items:center; gap:4px; margin-bottom:6px; }
+    .preview-section-title strong { color:#263642; font-size:.52rem; font-weight:800; }
+    .preview-section-title span { color:#078b79; font-size:.43rem; font-weight:700; white-space:nowrap; }
+    .preview-appointment { display:grid; grid-template-columns:28px 20px minmax(0,1fr) auto; gap:4px; align-items:center; padding:6px 0; border-top:1px solid #f0f0ec; }
+    .preview-appointment > span { color:#7b8994; font-size:.42rem; }
+    .preview-patient { display:grid; place-items:center; width:19px; height:19px; border-radius:50%; background:#e8f2ef; color:#087f72; font-size:.38rem; font-style:normal; font-weight:800; }
+    .preview-appointment b { overflow:hidden; color:#2b3c47; font-size:.45rem; font-weight:700; text-overflow:ellipsis; white-space:nowrap; }
+    .preview-appointment em { padding:3px 4px; border-radius:4px; background:#e5f6ef; color:#11805f; font-size:.37rem; font-style:normal; font-weight:700; white-space:nowrap; }
+    .preview-appointment:nth-of-type(3) em { background:#eef3fb; color:#527cad; }
+    .preview-right { display:grid; align-content:start; gap:8px; }
+    .preview-action-grid { display:grid; grid-template-columns:1fr 1fr; gap:5px; }
+    .preview-action { display:flex; align-items:center; gap:5px; min-width:0; padding:6px 5px; border:1px solid #ecebe6; border-radius:7px; background:#faf9f6; }
+    .preview-action i { display:grid; place-items:center; width:19px; height:19px; flex:none; border-radius:6px; background:#f0efea; font-size:.56rem; font-style:normal; }
+    .preview-action b { overflow:hidden; color:#33434d; font-size:.4rem; text-overflow:ellipsis; white-space:nowrap; }
+    .preview-queue-copy { padding:12px 4px 7px; color:#8996a0; font-size:.45rem; text-align:center; }
+
+    .trust-bar { padding:17px 5vw; gap:12px clamp(18px,3vw,42px); background:#fff; border-bottom:1px solid #e9f0ed; }
+    .trust-item { color:#61766f; font-size:.79rem; }
+    .trust-dot { width:7px; height:7px; box-shadow:0 0 0 4px rgba(8,127,114,.08); }
+    section { scroll-margin-top:82px; padding:clamp(68px,8vw,102px) max(5vw,calc((100vw - 1180px)/2)); }
+    .section-label { letter-spacing:.1em; }
+    .section-title { font-family:'DM Sans',sans-serif; font-size:clamp(2rem,4vw,3rem); font-weight:750; letter-spacing:-.055em; }
+    .section-sub { line-height:1.7; }
+    .what-grid { gap:clamp(32px,6vw,76px); }
+    .what-copy p { font-size:1rem; line-height:1.8; }
+    .what-visual { position:relative; gap:10px; padding:clamp(22px,3vw,36px); border-radius:22px; box-shadow:0 24px 60px rgba(15,45,61,.16); }
+    .mock-bar { transition:transform .22s ease,background .22s ease; }
+    .mock-bar:hover { transform:translateX(5px); background:rgba(255,255,255,.16); }
+    .features { background:linear-gradient(180deg,#f3f8f5,#eef5f2); }
+    .feat-card,.role-card,.step,.inc-box,.faq-item { border-radius:18px; }
+    .feat-card { padding:26px; box-shadow:0 2px 6px rgba(24,64,53,.025); }
+    .feat-card:hover { transform:translateY(-7px); box-shadow:0 22px 40px rgba(24,64,53,.11); border-color:#c5e3d8; }
+    .feat-icon { display:grid; place-items:center; width:48px; height:48px; margin-bottom:18px; border-radius:14px; background:#eaf6f0; transition:transform .25s ease,background .25s ease; }
+    .feat-card:hover .feat-icon { transform:rotate(-5deg) scale(1.08); background:#ddf0e7; }
+    .feat-title { font-size:1.01rem; letter-spacing:-.025em; }
+    .feat-desc { line-height:1.72; }
+    .step { background:#fff; transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease; }
+    .step:hover { transform:translateY(-4px); border-color:#b9dfd0; box-shadow:0 14px 28px rgba(24,64,53,.08); }
+    .step-num { box-shadow:0 7px 16px rgba(8,127,114,.18); transition:transform .22s ease; }
+    .step:hover .step-num { transform:scale(1.07) rotate(-4deg); }
+    .role-card { transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease; }
+    .role-card:hover { transform:translateY(-5px); border-color:#8ecfba; box-shadow:0 16px 32px rgba(24,64,53,.08); }
+    .pricing { background:radial-gradient(ellipse at 50% 0%,#24574b,#14332f 62%); }
+    .plan-card { min-height:100%; display:flex; flex-direction:column; border-radius:20px; transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease; }
+    .plan-card:hover { transform:translateY(-8px); border-color:rgba(94,234,212,.55); box-shadow:0 24px 50px rgba(0,0,0,.2); }
+    .plan-card.popular { transform:translateY(-8px); }
+    .plan-features { flex:1; }
+    .plan-btn { padding:14px; border-radius:11px; }
+    .plan-btn-fill { box-shadow:0 8px 20px rgba(8,127,114,.26); }
+    .plan-btn-fill:hover { transform:translateY(-2px); box-shadow:0 12px 26px rgba(8,127,114,.35); }
+    .inc-box { box-shadow:0 8px 28px rgba(24,64,53,.045); transition:transform .22s ease,box-shadow .22s ease; }
+    .inc-box:hover { transform:translateY(-4px); box-shadow:0 18px 36px rgba(24,64,53,.09); }
+    .faq-item { transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease; }
+    .faq-item:hover { transform:translateY(-3px); border-color:#bedfd2; box-shadow:0 12px 24px rgba(24,64,53,.06); }
+    .cta-section { position:relative; overflow:hidden; background:linear-gradient(125deg,#078a77,#075c51); }
+    .cta-section::before { content:''; position:absolute; width:360px; height:360px; left:-180px; top:-220px; border:1px solid rgba(255,255,255,.18); border-radius:50%; box-shadow:0 0 0 35px rgba(255,255,255,.04),0 0 0 70px rgba(255,255,255,.03); }
+    .cta-section h2 { font-family:'DM Sans',sans-serif; font-weight:750; letter-spacing:-.05em; }
+    .btn-white { border-radius:12px; }
+    .footer-links a:hover { color:#a5ead5; }
+
+    .reveal { opacity:0; transform:translateY(25px); transition:opacity .7s cubic-bezier(.16,1,.3,1),transform .7s cubic-bezier(.16,1,.3,1); }
+    .reveal.visible { opacity:1; transform:none; }
+    .plan-card.popular.reveal.visible { transform:translateY(-8px); }
+    .features-grid .feat-card.reveal:nth-child(4n+2),.roles-grid .role-card.reveal:nth-child(even),.plans .plan-card.reveal:nth-child(2) { transition-delay:.08s; }
+    .features-grid .feat-card.reveal:nth-child(4n+3),.roles-grid .role-card.reveal:nth-child(3) { transition-delay:.14s; }
+    .features-grid .feat-card.reveal:nth-child(4n+4),.roles-grid .role-card.reveal:nth-child(4) { transition-delay:.2s; }
+
+    @media (max-width:1000px) {
+      .hero-content { grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:32px; }
+      .hero h1 { font-size:clamp(3rem,6vw,4.4rem); }
+      .preview-content { padding:10px; }
+      .preview-lower { grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr); gap:6px; }
+      .preview-appointments,.preview-actions,.preview-queue { padding:7px; }
+      .preview-action { padding:5px 3px; }
+    }
+    @media (max-width:768px) {
+      nav { padding-inline:20px; }
+      .nav-login { display:none; }
+      .nav-cta { display:inline-flex; padding:10px 12px; font-size:.78rem; }
+      .nav-toggle { width:38px; height:38px; flex-shrink:0; }
+      .nav-actions { gap:7px; }
+      .hero { min-height:auto; padding:58px 20px 54px; }
+      .hero-content { grid-template-columns:1fr; gap:36px; }
+      .hero-inner { max-width:620px; }
+      .hero h1 { font-size:clamp(3.1rem,11vw,4.7rem); }
+      .hero-sub { max-width:600px; }
+      .hero-panel { justify-self:center; max-width:650px; }
+      .hero-assurance { gap:9px 14px; }
+      .trust-bar { justify-content:flex-start; padding-inline:20px; gap:12px 18px; }
+      section { padding:66px 20px; }
+      .section-head { margin-bottom:36px; }
+    }
+    @media (max-width:520px) {
+      nav { padding-inline:15px; }
+      .nav-name { font-size:1.18rem; }
+      .nav-logo { width:35px; height:35px; }
+      .nav-cta { font-size:.7rem; padding:9px 10px; }
+      .hero { padding:47px 18px 44px; }
+      .hero h1 { font-size:clamp(2.8rem,13vw,4rem); }
+      .hero-badge { font-size:.68rem; }
+      .hero-cta-row { align-items:flex-start; flex-direction:column; gap:14px; }
+      .btn-primary { padding:14px 16px; font-size:.89rem; }
+      .hero-assurance { flex-direction:column; gap:7px; }
+      .hero-panel { border-radius:13px; }
+      .app-preview { grid-template-columns:72px minmax(0,1fr); min-height:345px; }
+      .preview-sidebar { gap:8px; padding:10px 5px 8px; }
+      .preview-brand { gap:3px; padding-inline:0; font-size:.59rem; }
+      .preview-mark { width:19px; height:19px; }
+      .preview-brand-name small,.preview-clinic small,.preview-nav-label,.preview-nav-text { display:none; }
+      .preview-clinic { padding:5px 4px; text-align:center; }
+      .preview-clinic strong { font-size:.43rem; }
+      .preview-nav-item { justify-content:center; padding:6px 3px; }
+      .preview-nav-item i { width:auto; }
+      .preview-topbar { height:43px; padding-inline:8px; }
+      .preview-topbar strong { font-size:.53rem; }
+      .preview-mode { padding:4px 5px; font-size:.42rem; }
+      .preview-content { padding:9px 7px 10px; }
+      .preview-heading { align-items:flex-start; flex-direction:column; gap:5px; margin-bottom:7px; }
+      .preview-tabs { gap:3px; font-size:.39rem; }
+      .preview-tabs span { padding:4px 5px; }
+      .preview-metrics { gap:4px; }
+      .preview-metric { padding:6px 5px; }
+      .preview-metric-icon { width:19px; height:19px; margin-bottom:4px; }
+      .preview-metric strong { font-size:.91rem; }
+      .preview-metric span { font-size:.39rem; }
+      .preview-metric small { font-size:.36rem; }
+      .preview-lower { grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr); gap:5px; margin-top:7px; }
+      .preview-appointments,.preview-actions,.preview-queue { padding:6px 5px; }
+      .preview-section-title strong { font-size:.45rem; }
+      .preview-section-title span { font-size:.36rem; }
+      .preview-appointment { grid-template-columns:23px 17px minmax(0,1fr); gap:3px; padding:5px 0; }
+      .preview-patient { width:16px; height:16px; }
+      .preview-appointment b { font-size:.39rem; }
+      .preview-appointment em { display:none; }
+      .preview-action-grid { gap:3px; }
+      .preview-action { gap:3px; padding:4px 2px; }
+      .preview-action i { width:15px; height:15px; }
+      .preview-action b { font-size:.34rem; }
+      .preview-queue-copy { padding:7px 2px 3px; font-size:.38rem; }
+      .what-visual { padding:18px 14px; }
+      .mock-bar { padding:12px; }
+      .mock-bar-sub { font-size:.68rem; }
+      .features-grid,.roles-grid { grid-template-columns:1fr; }
+      .steps { gap:12px; }
+      .step { grid-template-columns:42px 1fr; gap:13px; padding:18px; }
+      .step-num { width:38px; height:38px; }
+      .plans { gap:18px; }
+      .plan-card,.plan-card.popular { transform:none; padding:26px 22px; }
+      .plan-card:hover { transform:translateY(-4px); }
+      .included-grid { gap:16px; }
+      .inc-box { padding:23px; }
+      .cta-section { padding:65px 20px; }
+      .cta-contact { gap:15px; }
+      footer { padding:28px 20px; }
+      .footer-links { flex-wrap:wrap; }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      html { scroll-behavior:auto; }
+      *,*::before,*::after { animation-duration:.01ms!important; animation-iteration-count:1!important; scroll-behavior:auto!important; transition-duration:.01ms!important; }
+      .reveal { opacity:1; transform:none; }
     }
   </style>
 </head>
@@ -508,12 +829,16 @@
       <span class="nav-name">CareSync</span>
     </a>
     <ul class="nav-links">
+      <li><a href="#about">Why CareSync</a></li>
       <li><a href="#features">Features</a></li>
-      <li><a href="#how">How It Works</a></li>
       <li><a href="#pricing">Pricing</a></li>
       <li><a href="#faq">FAQ</a></li>
     </ul>
-    <a class="nav-cta" href="#pricing">Start Free Trial</a>
+    <div class="nav-actions">
+      <a class="nav-login" href="https://caresync.alphawavesoftware.com/auth/login">Log in</a>
+      <a class="nav-cta" href="#pricing">Explore plans <span aria-hidden="true">→</span></a>
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
+    </div>
   </nav>
 
   <!-- ════════════════════════════════════════
@@ -523,74 +848,94 @@
     <div class="hero-content">
       <div class="hero-inner">
         <div class="hero-badge">
-        <span>🇮🇳</span> Made for Indian Clinics · by AlphaWave Software
+          <span class="hero-badge-dot" aria-hidden="true"></span>
+          Clinic management, thoughtfully connected
         </div>
-        <h1>
-          Run Your Clinic <em>Smarter,</em><br />Not Harder
-        </h1>
+        <h1>Less admin.<br /><em>More care.</em></h1>
         <p class="hero-sub">
-          CareSync replaces paper registers, messy WhatsApp groups and disconnected billing software with
-        one clean, fast platform — accessible from any phone, tablet or computer.
+          Bring appointments, patient records, prescriptions and billing together in one simple workspace — so your team can spend less time switching tools and more time caring for people.
         </p>
         <div class="hero-cta-row">
-        <a class="btn-primary" href="#pricing">Start 30-Day Free Trial →</a>
-        <a class="btn-ghost" href="#features">↓ &nbsp;See all features</a>
+          <a class="btn-primary" href="#pricing">Explore plans <span aria-hidden="true">→</span></a>
+          <a class="btn-ghost" href="https://wa.me/919157877809?text=Hi%20CareSync%2C%20I%27d%20like%20to%20see%20a%20clinic%20demo."><span class="play-icon" aria-hidden="true">↗</span> Talk to our team</a>
         </div>
-        <div class="hero-stats" aria-label="Key statistics">
-          <div class="stat-item">
-            <span class="stat-num">1,200+</span>
-            <span class="stat-label">Patients Managed</span>
-          </div>
-          <div class="stat-item">
-            <span class="stat-num">3+</span>
-            <span class="stat-label">Active Clinics</span>
-          </div>
-          <div class="stat-item">
-            <span class="stat-num">99.9%</span>
-            <span class="stat-label">Uptime Guaranteed</span>
-          </div>
-          <div class="stat-item">
-            <span class="stat-num">30</span>
-            <span class="stat-label">Days Free Trial</span>
-          </div>
+        <div class="hero-assurance" aria-label="Trial details">
+          <span><b aria-hidden="true">✓</b> 30-day plan access</span>
+          <span><b aria-hidden="true">✓</b> Plan and payment shown at checkout</span>
+          <span><b aria-hidden="true">✓</b> Works on your devices</span>
         </div>
       </div>
-      <aside class="hero-panel" aria-label="Platform highlights">
-        <div class="hero-panel-top">
-          <p class="hero-panel-title">Clinic Snapshot</p>
-          <span class="hero-panel-live">Live</span>
+      <aside class="hero-panel" aria-label="Illustrative CareSync clinic dashboard preview">
+        <div class="app-preview" aria-hidden="true">
+          <aside class="preview-sidebar">
+            <div class="preview-brand">
+              <span class="preview-mark">✚</span>
+              <span class="preview-brand-name">Care<span>Sync</span><small>BY ALPHAWAVE</small></span>
+            </div>
+            <div class="preview-clinic"><strong>Your Clinic</strong><small>📍 Pune</small></div>
+            <div class="preview-nav">
+              <span class="preview-nav-item selected"><i>🏠</i><span class="preview-nav-text">Dashboard</span></span>
+              <span class="preview-nav-item"><i>📅</i><span class="preview-nav-text">Appointments</span></span>
+              <span class="preview-nav-item"><i>👥</i><span class="preview-nav-text">Patients</span></span>
+              <span class="preview-nav-item"><i>💊</i><span class="preview-nav-text">Prescriptions</span></span>
+              <span class="preview-nav-item"><i>🧾</i><span class="preview-nav-text">Billing</span></span>
+              <span class="preview-nav-label">MANAGE</span>
+              <span class="preview-nav-item"><i>👤</i><span class="preview-nav-text">Users</span></span>
+              <span class="preview-nav-item"><i>📊</i><span class="preview-nav-text">Reports</span></span>
+            </div>
+          </aside>
+          <div class="preview-main">
+            <div class="preview-topbar">
+              <div><strong>Good morning, Doctor 👋</strong><small>Monday, 30 November · 09:18 am</small></div>
+              <span class="preview-mode">☀ Light</span>
+            </div>
+            <div class="preview-content">
+              <div class="preview-heading">
+                <span class="preview-eyebrow">📊 LIVE DASHBOARD · SAMPLE DATA</span>
+                <div class="preview-tabs"><span class="selected">Today</span><span>This Week</span><span>This Month</span></div>
+              </div>
+              <div class="preview-metrics">
+                <div class="preview-metric"><div class="preview-metric-icon">👥</div><strong>248</strong><span>Total Patients</span><small>Active records</small></div>
+                <div class="preview-metric"><div class="preview-metric-icon">📅</div><strong>12</strong><span>Today's Appointments</span><small>3 pending</small></div>
+                <div class="preview-metric"><div class="preview-metric-icon">💊</div><strong>8</strong><span>Prescriptions Today</span><small>Issued today</small></div>
+                <div class="preview-metric"><div class="preview-metric-icon">💰</div><strong>₹18,400</strong><span>Revenue</span><small>24 invoices</small></div>
+              </div>
+              <div class="preview-lower">
+                <div class="preview-appointments">
+                  <div class="preview-section-title"><strong>Today's Appointments</strong><span>View all →</span></div>
+                  <div class="preview-appointment"><span>09:30</span><i class="preview-patient">PS</i><b>Patient consultation</b><em>Confirmed</em></div>
+                  <div class="preview-appointment"><span>10:00</span><i class="preview-patient">AM</i><b>Follow-up visit</b><em>Waiting</em></div>
+                  <div class="preview-appointment"><span>10:30</span><i class="preview-patient">RK</i><b>New patient visit</b><em>Upcoming</em></div>
+                </div>
+                <div class="preview-right">
+                  <div class="preview-actions">
+                    <div class="preview-section-title"><strong>Quick Actions</strong></div>
+                    <div class="preview-action-grid">
+                      <div class="preview-action"><i>👤</i><b>Add Patient</b></div>
+                      <div class="preview-action"><i>📋</i><b>New Prescription</b></div>
+                      <div class="preview-action"><i>🧾</i><b>Create Invoice</b></div>
+                      <div class="preview-action"><i>📅</i><b>Book Appointment</b></div>
+                    </div>
+                  </div>
+                  <div class="preview-queue">
+                    <div class="preview-section-title"><strong>Patient Queue</strong><span>2 waiting</span></div>
+                    <div class="preview-queue-copy">Your team’s next patients, at a glance.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
-        <div class="hero-panel-grid">
-          <div class="hero-kpi">
-            <p class="hero-kpi-value">42</p>
-            <p class="hero-kpi-label">Today's Visits</p>
-          </div>
-          <div class="hero-kpi">
-            <p class="hero-kpi-value">18</p>
-            <p class="hero-kpi-label">Prescriptions</p>
-          </div>
-          <div class="hero-kpi">
-            <p class="hero-kpi-value">37K</p>
-            <p class="hero-kpi-label">Today's Billing</p>
-          </div>
-          <div class="hero-kpi">
-            <p class="hero-kpi-value">0</p>
-            <p class="hero-kpi-label">Double Bookings</p>
-          </div>
-        </div>
-        <p class="hero-panel-note">Appointments, prescriptions and billing update here in real time for your full team.</p>
       </aside>
     </div>
   </header>
 
   <!-- TRUST BAR -->
   <div class="trust-bar" role="complementary" aria-label="Trust signals">
-    <span class="trust-item"><span class="trust-dot"></span>No credit card required</span>
-    <span class="trust-item"><span class="trust-dot"></span>100% web-based — no install</span>
-    <span class="trust-item"><span class="trust-dot"></span>SSL encrypted &amp; daily backups</span>
-    <span class="trust-item"><span class="trust-dot"></span>GST billing included</span>
-    <span class="trust-item"><span class="trust-dot"></span>WhatsApp reminders</span>
-    <span class="trust-item"><span class="trust-dot"></span>Cancel anytime</span>
+    <span class="trust-item"><span class="trust-dot"></span>Designed for real clinic workflows</span>
+    <span class="trust-item"><span class="trust-dot"></span>Appointments to billing, connected</span>
+    <span class="trust-item"><span class="trust-dot"></span>Use from desktop, tablet or mobile</span>
+    <span class="trust-item"><span class="trust-dot"></span>30-day plan access</span>
   </div>
 
   <!-- ════════════════════════════════════════
@@ -673,7 +1018,7 @@
       <article class="feat-card">
         <span class="feat-icon" aria-hidden="true">📅</span>
         <h3 class="feat-title">Smart Appointment Scheduling</h3>
-        <p class="feat-desc">Book, confirm &amp; track appointments with a live day-wise calendar. Each doctor gets their own slot schedule. <strong>No double-bookings — ever.</strong></p>
+        <p class="feat-desc">Book, confirm &amp; track appointments with a day-wise calendar. Keep each doctor's schedule and upcoming visits easy to see.</p>
       </article>
       <article class="feat-card">
         <span class="feat-icon" aria-hidden="true">👥</span>
@@ -693,7 +1038,7 @@
       <article class="feat-card">
         <span class="feat-icon" aria-hidden="true">📲</span>
         <h3 class="feat-title">WhatsApp Appointment Reminders</h3>
-        <p class="feat-desc">Automatic reminders sent 24 hours before every appointment. Proven to reduce no-shows and last-minute cancellations — hands-free.</p>
+        <p class="feat-desc">Keep patients informed with timely appointment reminders and reduce the back-and-forth around upcoming visits.</p>
       </article>
       <article class="feat-card">
         <span class="feat-icon" aria-hidden="true">📊</span>
@@ -815,7 +1160,7 @@
     <div class="section-head">
       <p class="section-label">Plans &amp; Pricing</p>
       <h2 id="price-title" class="section-title">Simple, Transparent Pricing</h2>
-      <p class="section-sub">All plans include a 30-day free trial with full access. No credit card required to start.</p>
+      <p class="section-sub">Choose a monthly plan for your clinic. Review the selected plan and payment details before completing setup.</p>
     </div>
     <div class="plans">
       <!-- Basic -->
@@ -831,9 +1176,9 @@
           <li>Billing &amp; GST invoices</li>
           <li>Revenue reports</li>
           <li>Patient portal</li>
-          <li>SSL encryption &amp; daily backups</li>
+          <li>Dedicated clinic workspace</li>
         </ul>
-        <a class="plan-btn plan-btn-outline" href="tel:9157877809">Get Started</a>
+        <a class="plan-btn plan-btn-outline" href="https://caresync.alphawavesoftware.com/auth/signup?type=clinic&plan=basic">Get Started</a>
       </div>
       <!-- Pro -->
       <div class="plan-card popular">
@@ -849,7 +1194,7 @@
           <li>Advanced revenue analytics</li>
           <li>Priority email support</li>
         </ul>
-        <a class="plan-btn plan-btn-fill" href="tel:9157877809">Start Free Trial</a>
+        <a class="plan-btn plan-btn-fill" href="https://caresync.alphawavesoftware.com/auth/signup?type=clinic&plan=pro">Choose Pro</a>
       </div>
       <!-- Enterprise -->
       <div class="plan-card">
@@ -864,10 +1209,10 @@
           <li>Custom onboarding &amp; training</li>
           <li>Priority support SLA</li>
         </ul>
-        <a class="plan-btn plan-btn-outline" href="mailto:info@alphawavesoftware.com">Contact Us</a>
+        <a class="plan-btn plan-btn-outline" href="https://caresync.alphawavesoftware.com/auth/signup?type=clinic&plan=enterprise">Choose Enterprise</a>
       </div>
     </div>
-    <p class="pricing-note">All plans include a 30-day free trial · No credit card needed · Cancel anytime</p>
+    <p class="pricing-note">Plans are billed monthly · Each paid period provides 30 days of access · Payment is confirmed at checkout</p>
   </section>
 
   <!-- ════════════════════════════════════════
@@ -888,9 +1233,8 @@
           <li><span>✅</span> Billing &amp; GST invoices</li>
           <li><span>✅</span> Revenue reports &amp; dashboard</li>
           <li><span>✅</span> Patient self-service portal</li>
-          <li><span>✅</span> SSL encryption</li>
-          <li><span>✅</span> Daily data backups</li>
-          <li><span>✅</span> 30-day free trial</li>
+          <li><span>✅</span> Individual clinic workspace</li>
+          <li><span>✅</span> 30 days of access per paid period</li>
         </ul>
       </div>
       <div class="inc-box">
@@ -918,8 +1262,8 @@
     </div>
     <div class="faq-grid">
       <div class="faq-item">
-        <p class="faq-q">Is there really a free trial?</p>
-        <p class="faq-a">Yes. Every new clinic gets 30 days of full access — no credit card, no commitment. Explore every feature before you decide.</p>
+        <p class="faq-q">How does billing work?</p>
+        <p class="faq-a">Choose a monthly plan during signup. The selected plan and payment amount are shown at checkout before you confirm. A paid period provides 30 days of access.</p>
       </div>
       <div class="faq-item">
         <p class="faq-q">Can I change my plan later?</p>
@@ -927,7 +1271,7 @@
       </div>
       <div class="faq-item">
         <p class="faq-q">Is my patient data safe?</p>
-        <p class="faq-a">Yes. All data is encrypted in transit (SSL) and at rest. We follow strict data privacy standards. Your data belongs to you — always.</p>
+        <p class="faq-a">CareSync keeps your clinic's workflows and patient records organized in a dedicated account. Contact our team if you have specific privacy or data-handling requirements before signup.</p>
       </div>
       <div class="faq-item">
         <p class="faq-q">Can patients book from their mobile?</p>
@@ -949,9 +1293,9 @@
   ════════════════════════════════════════ -->
   <section class="cta-section" aria-labelledby="cta-title">
     <h2 id="cta-title">Ready to Modernise Your Clinic?</h2>
-    <p>Start your 30-day free trial today — no credit card needed. Go live in under 10 minutes.</p>
+    <p>Choose the right plan for your clinic and bring your daily workflows into one workspace.</p>
     <div class="cta-row">
-      <a class="btn-white" href="tel:9157877809">📞 Call 9157877809</a>
+      <a class="btn-white" href="#pricing">Compare plans</a>
       <a class="btn-white" href="mailto:info@alphawavesoftware.com">✉️ Email Us</a>
     </div>
     <div class="cta-contact">
@@ -966,7 +1310,7 @@
   ════════════════════════════════════════ -->
   <footer role="contentinfo">
     <div class="footer-brand">CareSync <span>by AlphaWave Software</span></div>
-    <p class="footer-copy">© 2025 AlphaWave Software, Surat, Gujarat. All rights reserved.</p>
+    <p class="footer-copy">© 2026 AlphaWave Software, Surat, Gujarat. All rights reserved.</p>
     <div class="footer-links">
       <a href="tel:9157877809">Call</a>
       <a href="mailto:info@alphawavesoftware.com">Email</a>
@@ -974,6 +1318,44 @@
       <a href="#faq">FAQ</a>
     </div>
   </footer>
+
+  <script>
+    const revealTargets = document.querySelectorAll("section, .trust-bar, .features-grid .feat-card, .steps .step, .roles-grid .role-card, .plans .plan-card, .faq-grid .faq-item");
+    if ("IntersectionObserver" in window) {
+      revealTargets.forEach((element) => element.classList.add("reveal"));
+      const revealObserver = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.06 });
+      revealTargets.forEach((element) => revealObserver.observe(element));
+    }
+
+    const navigation = document.querySelector("nav");
+    const updateNavigation = () => {
+      navigation.classList.toggle("scrolled", window.scrollY > 12);
+    };
+    window.addEventListener("scroll", updateNavigation, { passive: true });
+    updateNavigation();
+
+    const menuToggle = document.querySelector(".nav-toggle");
+    const menuLinks = document.querySelector(".nav-links");
+    menuToggle?.addEventListener("click", () => {
+      const open = menuLinks.classList.toggle("open");
+      menuToggle.setAttribute("aria-expanded", String(open));
+      menuToggle.textContent = open ? "×" : "☰";
+    });
+    menuLinks?.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => {
+        menuLinks.classList.remove("open");
+        menuToggle?.setAttribute("aria-expanded", "false");
+        if (menuToggle) menuToggle.textContent = "☰";
+      });
+    });
+  </script>
 
 </body>
 </html>
