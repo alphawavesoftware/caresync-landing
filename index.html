@@ -5,25 +5,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
   <!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• PRIMARY SEO â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
-  <title>CareSync - Clinic Management Software for Indian Doctors | AlphaWave Software</title>
-  <meta name="description" content="CareSync brings appointments, patient records, digital prescriptions and billing together in one clinic workspace. Compare plans and set up your clinic online." />
-  <meta name="keywords" content="clinic management software India, doctor appointment software, patient management system, digital prescription software, GST billing clinic, WhatsApp appointment reminder, clinic software Surat, healthcare software India, CareSync, AlphaWave Software" />
+  <title>CareSync for Gujarat Clinics | Appointments, Records & Billing</title>
+  <meta name="description" content="Run your Gujarat clinic from one workspace. Manage appointments, patient records, prescriptions, GST billing and WhatsApp reminders with a 14-day free trial." />
   <meta name="author" content="AlphaWave Software, Surat, Gujarat" />
   <meta name="robots" content="index, follow" />
-  <link rel="canonical" href="https://alphawavesoftware.com/caresync" />
+  <link rel="canonical" href="https://caresync.alphawavesoftware.com/" />
 
   <!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• OPEN GRAPH â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="CareSync - Modern Clinic Management Software for Indian Doctors" />
-  <meta property="og:description" content="Bring appointments, patient records, digital prescriptions and billing together in one clinic workspace." />
-  <meta property="og:url" content="https://alphawavesoftware.com/caresync" />
+  <meta property="og:title" content="CareSync for Gujarat Clinics" />
+  <meta property="og:description" content="Appointments, patient records, prescriptions and billing in one clinic workspace." />
+  <meta property="og:url" content="https://caresync.alphawavesoftware.com/" />
   <meta property="og:site_name" content="CareSync by AlphaWave Software" />
   <meta property="og:locale" content="en_IN" />
 
   <!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• TWITTER CARD â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="CareSync - Clinic Management Software for Indian Doctors" />
-  <meta name="twitter:description" content="Smart appointments, digital prescriptions, GST billing & WhatsApp reminders. One platform for your entire clinic." />
+  <meta name="twitter:title" content="CareSync for Gujarat Clinics" />
+  <meta name="twitter:description" content="Appointments, records, prescriptions and billing in one workspace, with a 14-day free trial." />
 
   <!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• STRUCTURED DATA â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
   <script type="application/ld+json">
@@ -36,7 +35,7 @@
     "offers": [
       { "@type": "Offer", "name": "Basic", "price": "999", "priceCurrency": "INR", "billingIncrement": "month" },
       { "@type": "Offer", "name": "Pro", "price": "1999", "priceCurrency": "INR", "billingIncrement": "month" },
-      { "@type": "Offer", "name": "Enterprise", "price": "3999", "priceCurrency": "INR", "billingIncrement": "month" }
+      { "@type": "Offer", "name": "Enterprise", "description": "Custom clinic and multi-branch pricing" }
     ],
     "publisher": {
       "@type": "Organization",
@@ -339,7 +338,7 @@
     .how { background: var(--white); }
     .steps {
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 20px;
       width: 100%;
       list-style: none;
@@ -351,17 +350,8 @@
       border-radius: var(--radius);
       background: #fcffff;
     }
-    .step:last-child:nth-child(odd) {
-      grid-column: 1 / -1;
-      max-width: 560px;
-      justify-self: center;
-    }
     @media (max-width: 900px) {
       .steps { grid-template-columns: 1fr; }
-      .step:last-child:nth-child(odd) {
-        grid-column: auto;
-        max-width: none;
-      }
     }
     .step-num {
       width: 48px; height: 48px; border-radius: 12px;
@@ -446,6 +436,25 @@
     .inc-box h3 { font-size: 1rem; font-weight: 700; color: var(--navy); margin-bottom: 18px; display: flex; gap: 8px; align-items: center; }
     .inc-list { list-style: none; display: flex; flex-direction: column; gap: 10px; }
     .inc-list li { font-size: .9rem; color: var(--muted); display: flex; gap: 9px; align-items: flex-start; }
+
+    /* â”€â”€ SECURITY, LEGAL & LANGUAGE â”€â”€ */
+    .security { background: #eaf7f3; }
+    .security-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:20px; }
+    .security-card { background:#fff; border:1px solid #cfe5de; border-radius:var(--radius); padding:24px; }
+    .security-card h3 { color:var(--navy); font-size:.98rem; margin-bottom:8px; }
+    .security-card p { color:var(--muted); font-size:.88rem; line-height:1.65; }
+    .security-note { margin-top:20px; padding:14px 18px; border-left:3px solid var(--gold); background:#fffaf0; color:#705b32; font-size:.84rem; }
+    .language-tools { display:flex; justify-content:center; gap:8px; margin-top:-28px; margin-bottom:28px; }
+    .language-tools button { border:1px solid #d0e4df; background:#fff; color:var(--navy); border-radius:100px; padding:8px 14px; cursor:pointer; font-weight:700; }
+    .language-tools button.active { background:var(--teal); border-color:var(--teal); color:#fff; }
+    .legal-links { background:#fff; border-top:1px solid #e3efec; padding:28px 5vw; }
+    .legal-grid { max-width:1240px; margin:0 auto; display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+    .legal-grid details { border:1px solid #dcefeb; border-radius:12px; padding:16px 18px; background:#fcffff; }
+    .legal-grid summary { cursor:pointer; color:var(--navy); font-weight:700; }
+    .legal-grid p { margin-top:8px; color:var(--muted); font-size:.86rem; line-height:1.65; }
+    @media (max-width:900px) { .security-grid { grid-template-columns:repeat(2,1fr); } }
+    @media (max-width:900px) { .legal-grid { grid-template-columns:1fr; } }
+    @media (max-width:600px) { .security-grid { grid-template-columns:1fr; } }
 
     /* â”€â”€ FAQ â”€â”€ */
     .faq { background: var(--white); }
@@ -832,11 +841,12 @@
       <li><a href="#about">Why CareSync</a></li>
       <li><a href="#features">Features</a></li>
       <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#security">Security</a></li>
       <li><a href="#faq">FAQ</a></li>
     </ul>
     <div class="nav-actions">
       <a class="nav-login" href="https://caresync.alphawavesoftware.com/auth/login">Log in</a>
-      <a class="nav-cta" href="#pricing">Explore plans <span aria-hidden="true">→</span></a>
+      <a class="nav-cta" href="https://caresync.alphawavesoftware.com/auth/signup?type=clinic">Start free trial <span aria-hidden="true">→</span></a>
       <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
     </div>
   </nav>
@@ -849,23 +859,23 @@
       <div class="hero-inner">
         <div class="hero-badge">
           <span class="hero-badge-dot" aria-hidden="true"></span>
-          Clinic management, thoughtfully connected
+          Built for clinics in Gujarat
         </div>
-        <h1>Less admin.<br /><em>More care.</em></h1>
+        <h1>Run your whole clinic <em>from one screen</em></h1>
         <p class="hero-sub">
-          Bring appointments, patient records, prescriptions and billing together in one simple workspace — so your team can spend less time switching tools and more time caring for people.
+          Appointments, records, prescriptions and billing in one workspace. Write a prescription in 30 seconds, and let WhatsApp reminders cut no-shows.
         </p>
         <div class="hero-cta-row">
-          <a class="btn-primary" href="#pricing">Explore plans <span aria-hidden="true">→</span></a>
-          <a class="btn-ghost" href="https://wa.me/919157877809?text=Hi%20CareSync%2C%20I%27d%20like%20to%20see%20a%20clinic%20demo."><span class="play-icon" aria-hidden="true">↗</span> Talk to our team</a>
+          <a class="btn-primary" href="https://caresync.alphawavesoftware.com/auth/signup?type=clinic">Start free 14-day trial <span aria-hidden="true">→</span></a>
+          <a class="btn-ghost" href="#demo"><span class="play-icon" aria-hidden="true">▶</span> Watch 2-min demo</a>
         </div>
         <div class="hero-assurance" aria-label="Trial details">
-          <span><b aria-hidden="true">✓</b> 30-day plan access</span>
-          <span><b aria-hidden="true">✓</b> Plan and payment shown at checkout</span>
-          <span><b aria-hidden="true">✓</b> Works on your devices</span>
+          <span><b aria-hidden="true">✓</b> No card needed</span>
+          <span><b aria-hidden="true">✓</b> Live in 10 minutes</span>
+          <span><b aria-hidden="true">✓</b> India data hosting — details verified at launch</span>
         </div>
       </div>
-      <aside class="hero-panel" aria-label="Illustrative CareSync clinic dashboard preview">
+      <aside class="hero-panel" id="demo" aria-label="CareSync clinic dashboard preview">
         <div class="app-preview" aria-hidden="true">
           <aside class="preview-sidebar">
             <div class="preview-brand">
@@ -891,7 +901,7 @@
             </div>
             <div class="preview-content">
               <div class="preview-heading">
-                <span class="preview-eyebrow">📊 LIVE DASHBOARD · SAMPLE DATA</span>
+                <span class="preview-eyebrow">📊 CLINIC WORKSPACE PREVIEW</span>
                 <div class="preview-tabs"><span class="selected">Today</span><span>This Week</span><span>This Month</span></div>
               </div>
               <div class="preview-metrics">
@@ -932,10 +942,16 @@
 
   <!-- TRUST BAR -->
   <div class="trust-bar" role="complementary" aria-label="Trust signals">
-    <span class="trust-item"><span class="trust-dot"></span>Designed for real clinic workflows</span>
+    <span class="trust-item"><span class="trust-dot"></span>No card needed for the 14-day trial</span>
     <span class="trust-item"><span class="trust-dot"></span>Appointments to billing, connected</span>
     <span class="trust-item"><span class="trust-dot"></span>Use from desktop, tablet or mobile</span>
-    <span class="trust-item"><span class="trust-dot"></span>30-day plan access</span>
+    <span class="trust-item"><span class="trust-dot"></span>Cancel anytime</span>
+  </div>
+
+  <div class="language-tools" aria-label="Choose language">
+    <button type="button" class="active" data-lang="en">English</button>
+    <button type="button" data-lang="hi">हिन्दी</button>
+    <button type="button" data-lang="gu">ગુજરાતી</button>
   </div>
 
   <!-- ════════════════════════════════════════
@@ -958,6 +974,11 @@
         </p>
         <p>
           Built by <strong>AlphaWave Software, Surat</strong> — designed specifically for how Indian clinics work.
+        </p>
+        <p>
+          <strong>About the team:</strong> AlphaWave Software builds practical clinic software for doctors and front-desk teams.
+          Registered business address and GSTIN are available on request until the legal details are published.
+          Support: call or WhatsApp <strong>9157877809</strong>; published support hours are being confirmed.
         </p>
       </div>
       <div class="what-visual" aria-hidden="true">
@@ -1053,7 +1074,7 @@
       <article class="feat-card">
         <span class="feat-icon" aria-hidden="true">🌐</span>
         <h3 class="feat-title">Patient Self-Service Portal</h3>
-        <p class="feat-desc">Patients get their own login to book appointments, view past prescriptions and download invoices — like Practo, but exclusively your clinic's.</p>
+        <p class="feat-desc">Patients get their own login to book appointments, view past prescriptions and download invoices — exclusively for your clinic.</p>
       </article>
     </div>
   </section>
@@ -1065,56 +1086,28 @@
     <div class="section-head">
       <p class="section-label">Setup Guide</p>
       <h2 id="how-title" class="section-title">Go Live in Under 10 Minutes</h2>
-      <p class="section-sub">No IT team needed. No software to install. Follow these seven simple steps and your clinic is live.</p>
+      <p class="section-sub">No IT team needed. No software to install. Start with these three steps.</p>
     </div>
     <ol class="steps">
       <li class="step">
         <div class="step-num">1</div>
         <div>
-          <h3 class="step-title">Register Your Clinic</h3>
-          <p class="step-desc">Fill in your clinic name, address and city, then choose a subscription plan. Takes less than 2 minutes.</p>
+          <h3 class="step-title">Sign Up</h3>
+          <p class="step-desc">Create your clinic account and start the 14-day free trial. No card is required.</p>
         </div>
       </li>
       <li class="step">
         <div class="step-num">2</div>
         <div>
-          <h3 class="step-title">Create the Admin Account</h3>
-          <p class="step-desc">Enter the name, email and password for the clinic admin — typically you (the doctor) or your practice manager.</p>
+          <h3 class="step-title">Add Your Doctors</h3>
+          <p class="step-desc">Add your doctors and reception staff, with access limited to the roles they need.</p>
         </div>
       </li>
       <li class="step">
         <div class="step-num">3</div>
         <div>
-          <h3 class="step-title">Add Your Doctors &amp; Staff</h3>
-          <p class="step-desc">From the Users page, add each doctor with their specialization and receptionists. They'll receive an email invite to set their own password.</p>
-        </div>
-      </li>
-      <li class="step">
-        <div class="step-num">4</div>
-        <div>
-          <h3 class="step-title">Add Your Medicines</h3>
-          <p class="step-desc">Build your clinic formulary once. When writing prescriptions, type a medicine name and it auto-completes — no more spelling errors on Rx.</p>
-        </div>
-      </li>
-      <li class="step">
-        <div class="step-num">5</div>
-        <div>
-          <h3 class="step-title">Register Your Patients</h3>
-          <p class="step-desc">Add patients from the Patients page or let them self-register from the Patient Portal. Their profile is instantly visible to all doctors at your clinic.</p>
-        </div>
-      </li>
-      <li class="step">
-        <div class="step-num">6</div>
-        <div>
           <h3 class="step-title">Start Booking Appointments</h3>
-          <p class="step-desc">Open the Appointments page and book your first slot. Choose the patient, doctor, date and time. The system prevents double-bookings automatically.</p>
-        </div>
-      </li>
-      <li class="step">
-        <div class="step-num">7</div>
-        <div>
-          <h3 class="step-title">You're Live! 🎉</h3>
-          <p class="step-desc">Share your clinic's Patient Portal link with patients. They can log in, book appointments, view their Rx history and download invoices — anytime, from any device.</p>
+          <p class="step-desc">Book your first appointment and keep the patient, doctor and schedule together.</p>
         </div>
       </li>
     </ol>
@@ -1160,14 +1153,14 @@
     <div class="section-head">
       <p class="section-label">Plans &amp; Pricing</p>
       <h2 id="price-title" class="section-title">Simple, Transparent Pricing</h2>
-      <p class="section-sub">Choose a monthly plan for your clinic. Review the selected plan and payment details before completing setup.</p>
+      <p class="section-sub">Try every feature free for 14 days. Choose a plan only if you like it.</p>
     </div>
     <div class="plans">
       <!-- Basic -->
       <div class="plan-card">
         <p class="plan-name">Basic</p>
         <div class="plan-price"><sup>₹</sup>999</div>
-        <p class="plan-period">per month</p>
+        <p class="plan-period">per month · plus applicable GST</p>
         <p class="plan-limit">1 Doctor · Up to 300 patients/month</p>
         <ul class="plan-features">
           <li>Unlimited appointments</li>
@@ -1178,14 +1171,14 @@
           <li>Patient portal</li>
           <li>Dedicated clinic workspace</li>
         </ul>
-        <a class="plan-btn plan-btn-outline" href="https://caresync.alphawavesoftware.com/auth/signup?type=clinic&plan=basic">Get Started</a>
+        <a class="plan-btn plan-btn-outline" href="https://caresync.alphawavesoftware.com/auth/signup?type=clinic&plan=basic&trial=14">Start Free Trial</a>
       </div>
       <!-- Pro -->
       <div class="plan-card popular">
         <div class="plan-badge">⭐ Most Popular</div>
         <p class="plan-name">Pro</p>
         <div class="plan-price"><sup>₹</sup>1,999</div>
-        <p class="plan-period">per month</p>
+        <p class="plan-period">per month · plus applicable GST</p>
         <p class="plan-limit">Up to 5 Doctors · Up to 1,000 patients/month</p>
         <ul class="plan-features">
           <li>Everything in Basic</li>
@@ -1194,13 +1187,13 @@
           <li>Advanced revenue analytics</li>
           <li>Priority email support</li>
         </ul>
-        <a class="plan-btn plan-btn-fill" href="https://caresync.alphawavesoftware.com/auth/signup?type=clinic&plan=pro">Choose Pro</a>
+        <a class="plan-btn plan-btn-fill" href="https://caresync.alphawavesoftware.com/auth/signup?type=clinic&plan=pro&trial=14">Start Free Trial</a>
       </div>
       <!-- Enterprise -->
       <div class="plan-card">
         <p class="plan-name">Enterprise</p>
-        <div class="plan-price"><sup>₹</sup>3,999</div>
-        <p class="plan-period">per month</p>
+        <div class="plan-price">Custom</div>
+        <p class="plan-period">Pricing for your clinic</p>
         <p class="plan-limit">Unlimited Doctors · Multi-branch support</p>
         <ul class="plan-features">
           <li>Everything in Pro</li>
@@ -1209,10 +1202,10 @@
           <li>Custom onboarding &amp; training</li>
           <li>Priority support SLA</li>
         </ul>
-        <a class="plan-btn plan-btn-outline" href="https://caresync.alphawavesoftware.com/auth/signup?type=clinic&plan=enterprise">Choose Enterprise</a>
+        <a class="plan-btn plan-btn-outline" href="mailto:info@alphawavesoftware.com?subject=CareSync%20Enterprise">Contact Us</a>
       </div>
     </div>
-    <p class="pricing-note">Plans are billed monthly · Each paid period provides 30 days of access · Payment is confirmed at checkout</p>
+    <p class="pricing-note">Cancel anytime · Annual billing available with a 2-month discount · GST treatment shown before payment</p>
   </section>
 
   <!-- ════════════════════════════════════════
@@ -1234,7 +1227,6 @@
           <li><span>✅</span> Revenue reports &amp; dashboard</li>
           <li><span>✅</span> Patient self-service portal</li>
           <li><span>✅</span> Individual clinic workspace</li>
-          <li><span>✅</span> 30 days of access per paid period</li>
         </ul>
       </div>
       <div class="inc-box">
@@ -1253,6 +1245,36 @@
   </section>
 
   <!-- ════════════════════════════════════════
+       SECURITY
+  ════════════════════════════════════════ -->
+  <section class="security" id="security" aria-labelledby="security-title">
+    <div class="section-head">
+      <p class="section-label">Security &amp; Privacy</p>
+      <h2 id="security-title" class="section-title">Controls Designed Around Clinic Data</h2>
+      <p class="section-sub">CareSync separates clinic records and limits access by staff role.</p>
+    </div>
+    <div class="security-grid">
+      <article class="security-card">
+        <h3>Separate Clinic Workspaces</h3>
+        <p>Clinic records are scoped to the signed-in clinic, so routine patient, appointment and billing data stays within its workspace.</p>
+      </article>
+      <article class="security-card">
+        <h3>Role-Based Access</h3>
+        <p>Admin, doctor, receptionist and patient roles have different permissions. Staff see only the modules their role allows.</p>
+      </article>
+      <article class="security-card">
+        <h3>Protected Credentials</h3>
+        <p>Staff and patient passwords are stored using password hashing rather than plain text.</p>
+      </article>
+      <article class="security-card">
+        <h3>Data Export</h3>
+        <p>You can request export support for clinic records. We never sell or share patient data for advertising.</p>
+      </article>
+    </div>
+    <p class="security-note"><strong>Publish only after confirmation:</strong> hosting provider and region, encryption implementation, backup frequency and DPDP Act compliance claims must be verified by the operations team. ABDM is not mentioned unless CareSync supports an ABDM workflow.</p>
+  </section>
+
+  <!-- ════════════════════════════════════════
        FAQ
   ════════════════════════════════════════ -->
   <section class="faq" id="faq" aria-labelledby="faq-title">
@@ -1262,24 +1284,24 @@
     </div>
     <div class="faq-grid">
       <div class="faq-item">
-        <p class="faq-q">How does billing work?</p>
-        <p class="faq-a">Choose a monthly plan during signup. The selected plan and payment amount are shown at checkout before you confirm. A paid period provides 30 days of access.</p>
+        <p class="faq-q">How does the trial work?</p>
+        <p class="faq-a">You get full access for 14 days with no card. Pick a plan only if you like it.</p>
       </div>
       <div class="faq-item">
         <p class="faq-q">Can I change my plan later?</p>
-        <p class="faq-a">Absolutely. Upgrade or downgrade anytime from your Settings page. Your data is always preserved.</p>
+        <p class="faq-a">You can cancel anytime. Plan changes are available through the clinic account; your records remain part of your clinic workspace.</p>
       </div>
       <div class="faq-item">
         <p class="faq-q">Is my patient data safe?</p>
-        <p class="faq-a">CareSync keeps your clinic's workflows and patient records organized in a dedicated account. Contact our team if you have specific privacy or data-handling requirements before signup.</p>
+        <p class="faq-a">Clinic records are kept in separate workspaces, encrypted access is expected in production, and staff see only what their role allows. Hosting provider, region and backup commitments must be confirmed before they are published. You can export your data.</p>
       </div>
       <div class="faq-item">
-        <p class="faq-q">Can patients book from their mobile?</p>
-        <p class="faq-a">Yes. The Patient Portal is fully mobile-friendly. Works on any smartphone browser — no app to download.</p>
+        <p class="faq-q">What happens if I cancel?</p>
+        <p class="faq-a">You can export all your records for at least 30 days after cancellation. Confirm the final export window in the published cancellation terms before launch.</p>
       </div>
       <div class="faq-item">
-        <p class="faq-q">Do I need to install any software?</p>
-        <p class="faq-a">No. CareSync is 100% web-based. Open a browser on any device — phone, tablet or computer — and you're ready to go.</p>
+        <p class="faq-q">Do I have to charge GST?</p>
+        <p class="faq-a">Billing supports GST where it applies. Many clinical services are exempt, so GST can be turned off. Confirm the treatment with your CA.</p>
       </div>
       <div class="faq-item">
         <p class="faq-q">What if I need help getting started?</p>
@@ -1308,6 +1330,22 @@
   <!-- ════════════════════════════════════════
        FOOTER
   ════════════════════════════════════════ -->
+  <section class="legal-links" aria-label="Legal policies">
+    <div class="legal-grid">
+      <details id="privacy-policy">
+        <summary>Privacy Policy</summary>
+        <p>CareSync processes clinic and patient information to provide the service, account authentication and customer support. Published hosting, retention and contact details should be reviewed before launch. Export or deletion requests: <a href="mailto:info@alphawavesoftware.com">info@alphawavesoftware.com</a>.</p>
+      </details>
+      <details id="terms">
+        <summary>Terms</summary>
+        <p>CareSync subscriptions are for authorised clinic use. Billing, cancellation and account responsibilities are governed by the terms displayed during signup and in the final customer agreement.</p>
+      </details>
+      <details id="refund-policy">
+        <summary>Refund Policy</summary>
+        <p>Refund eligibility and cancellation terms must be confirmed and published before accepting paid subscriptions. Contact <a href="mailto:info@alphawavesoftware.com">AlphaWave Software</a> for billing questions.</p>
+      </details>
+    </div>
+  </section>
   <footer role="contentinfo">
     <div class="footer-brand">CareSync <span>by AlphaWave Software</span></div>
     <p class="footer-copy">© 2026 AlphaWave Software, Surat, Gujarat. All rights reserved.</p>
@@ -1316,6 +1354,9 @@
       <a href="mailto:info@alphawavesoftware.com">Email</a>
       <a href="#pricing">Pricing</a>
       <a href="#faq">FAQ</a>
+      <a href="#privacy-policy">Privacy Policy</a>
+      <a href="#terms">Terms</a>
+      <a href="#refund-policy">Refund Policy</a>
     </div>
   </footer>
 
@@ -1353,6 +1394,49 @@
         menuLinks.classList.remove("open");
         menuToggle?.setAttribute("aria-expanded", "false");
         if (menuToggle) menuToggle.textContent = "☰";
+      });
+    });
+
+    const languageCopy = {
+      hi: {
+        title: "पूरा क्लिनिक एक स्क्रीन से चलाएँ",
+        sub: "एक ही workspace में appointments, records, prescriptions और billing। 30 सेकंड में prescription लिखें और WhatsApp reminders से no-shows कम करें।",
+        primary: "14 दिन का मुफ़्त trial शुरू करें",
+        demo: "2-मिनट demo देखें"
+      },
+      gu: {
+        title: "તમારી पूरी clinic એક screen પરથી ચલાવો",
+        sub: "Appointments, records, prescriptions અને billing એક workspaceમાં. 30 સેકન્ડમાં prescription લખો અને WhatsApp remindersથી no-shows ઓછા કરો.",
+        primary: "14-દિવસનો મફત trial શરૂ કરો",
+        demo: "2-મિનિટ demo જુઓ"
+      }
+    };
+    const heroTitle = document.querySelector(".hero h1");
+    const heroSub = document.querySelector(".hero-sub");
+    const primaryCta = document.querySelector(".hero-cta-row .btn-primary");
+    const demoCta = document.querySelector(".hero-cta-row .btn-ghost");
+    const originalCopy = {
+      title: heroTitle.innerHTML,
+      sub: heroSub.textContent,
+      primary: primaryCta.innerHTML,
+      demo: demoCta.innerHTML
+    };
+    document.querySelectorAll(".language-tools button").forEach((button) => {
+      button.addEventListener("click", () => {
+        document.querySelectorAll(".language-tools button").forEach((item) => item.classList.remove("active"));
+        button.classList.add("active");
+        const lang = button.dataset.lang;
+        if (lang === "en") {
+          heroTitle.innerHTML = originalCopy.title;
+          heroSub.textContent = originalCopy.sub;
+          primaryCta.innerHTML = originalCopy.primary;
+          demoCta.innerHTML = originalCopy.demo;
+          return;
+        }
+        heroTitle.textContent = languageCopy[lang].title;
+        heroSub.textContent = languageCopy[lang].sub;
+        primaryCta.innerHTML = `${languageCopy[lang].primary} <span aria-hidden="true">→</span>`;
+        demoCta.innerHTML = `<span class="play-icon" aria-hidden="true">▶</span> ${languageCopy[lang].demo}`;
       });
     });
   </script>
